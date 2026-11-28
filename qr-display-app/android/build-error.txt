@@ -1,0 +1,608 @@
+> Task :gradle-plugin:settings-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle-plugin:shared:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle-plugin:shared:compileKotlin UP-TO-DATE
+> Task :gradle-plugin:shared:compileJava NO-SOURCE
+> Task :gradle-plugin:shared:processResources NO-SOURCE
+> Task :gradle-plugin:shared:classes UP-TO-DATE
+> Task :gradle-plugin:shared:jar UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:compileKotlin UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:compileJava NO-SOURCE
+> Task :gradle-plugin:settings-plugin:pluginDescriptors UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:processResources UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:classes UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:jar UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle-plugin:react-native-gradle-plugin:compileKotlin UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:compileJava NO-SOURCE
+> Task :gradle-plugin:react-native-gradle-plugin:pluginDescriptors UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:processResources UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:classes UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:jar UP-TO-DATE
+
+> Configure project :app
+WARNING: The option setting 'android.builtInKotlin=false' is deprecated.
+The current default is 'true'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+WARNING: The option setting 'android.newDsl=false' is deprecated.
+The current default is 'true'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+WARNING: API 'applicationVariants' is obsolete and has been replaced with 'AndroidComponentsExtension'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+The legacy variant API is disabled by default in AGP 9.0, but can be re-enabled by adding 
+    android.newDsl=false
+to this project's gradle.properties file.
+For more information, see http://developer.android.com/build/r/new-dsl.
+
+To determine what is calling applicationVariants, use -Pandroid.debug.obsoleteApi=true on the command line to display more information.
+WARNING: API 'testVariants' is obsolete and has been replaced with 'AndroidComponentsExtension'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+The legacy variant API is disabled by default in AGP 9.0, but can be re-enabled by adding 
+    android.newDsl=false
+to this project's gradle.properties file.
+For more information, see http://developer.android.com/build/r/new-dsl.
+
+To determine what is calling testVariants, use -Pandroid.debug.obsoleteApi=true on the command line to display more information.
+WARNING: API 'unitTestVariants' is obsolete and has been replaced with 'AndroidComponentsExtension'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+The legacy variant API is disabled by default in AGP 9.0, but can be re-enabled by adding 
+    android.newDsl=false
+to this project's gradle.properties file.
+For more information, see http://developer.android.com/build/r/new-dsl.
+
+To determine what is calling unitTestVariants, use -Pandroid.debug.obsoleteApi=true on the command line to display more information.
+
+> Configure project :react-native-keychain
+WARNING: API 'libraryVariants' is obsolete and has been replaced with 'AndroidComponentsExtension'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+The legacy variant API is disabled by default in AGP 9.0, but can be re-enabled by adding 
+    android.newDsl=false
+to this project's gradle.properties file.
+For more information, see http://developer.android.com/build/r/new-dsl.
+
+To determine what is calling libraryVariants, use -Pandroid.debug.obsoleteApi=true on the command line to display more information.
+
+> Task :app:generateAutolinkingNewArchitectureFiles UP-TO-DATE
+> Task :app:generateAutolinkingPackageList UP-TO-DATE
+> Task :app:generateCodegenSchemaFromJavaScript SKIPPED
+> Task :app:generateCodegenArtifactsFromSchema SKIPPED
+> Task :app:generateReactNativeEntryPoint UP-TO-DATE
+> Task :react-native-keychain:generateCodegenSchemaFromJavaScript UP-TO-DATE
+> Task :react-native-keychain:generateCodegenArtifactsFromSchema UP-TO-DATE
+> Task :react-native-keychain:preBuild UP-TO-DATE
+> Task :react-native-safe-area-context:generateCodegenSchemaFromJavaScript UP-TO-DATE
+> Task :react-native-safe-area-context:generateCodegenArtifactsFromSchema UP-TO-DATE
+> Task :react-native-safe-area-context:preBuild UP-TO-DATE
+> Task :react-native-screens:generateCodegenSchemaFromJavaScript UP-TO-DATE
+> Task :react-native-screens:generateCodegenArtifactsFromSchema UP-TO-DATE
+> Task :react-native-screens:preBuild UP-TO-DATE
+> Task :react-native-svg:generateCodegenSchemaFromJavaScript UP-TO-DATE
+> Task :react-native-svg:generateCodegenArtifactsFromSchema UP-TO-DATE
+> Task :react-native-svg:preBuild UP-TO-DATE
+> Task :sayem314_react-native-keep-awake:generateCodegenSchemaFromJavaScript
+> Task :sayem314_react-native-keep-awake:generateCodegenArtifactsFromSchema
+> Task :sayem314_react-native-keep-awake:preBuild
+> Task :app:preBuild
+> Task :app:preDebugBuild
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:generateDebugBuildConfig UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :react-native-keychain:preDebugBuild UP-TO-DATE
+> Task :react-native-keychain:processDebugNavigationResources UP-TO-DATE
+> Task :react-native-safe-area-context:preDebugBuild UP-TO-DATE
+> Task :react-native-safe-area-context:processDebugNavigationResources UP-TO-DATE
+> Task :react-native-screens:preDebugBuild UP-TO-DATE
+> Task :react-native-screens:processDebugNavigationResources UP-TO-DATE
+> Task :react-native-svg:preDebugBuild UP-TO-DATE
+> Task :react-native-svg:processDebugNavigationResources UP-TO-DATE
+> Task :sayem314_react-native-keep-awake:preDebugBuild
+> Task :sayem314_react-native-keep-awake:processDebugNavigationResources UP-TO-DATE
+> Task :app:processDebugNavigationResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:generateDebugRFile UP-TO-DATE
+> Task :react-native-keychain:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :react-native-keychain:generateDebugBuildConfig UP-TO-DATE
+> Task :react-native-keychain:generateDebugResources UP-TO-DATE
+> Task :react-native-keychain:packageDebugResources UP-TO-DATE
+> Task :react-native-keychain:parseDebugLocalResources UP-TO-DATE
+> Task :react-native-keychain:generateDebugRFile UP-TO-DATE
+> Task :react-native-keychain:compileDebugKotlin UP-TO-DATE
+> Task :react-native-keychain:javaPreCompileDebug UP-TO-DATE
+> Task :react-native-keychain:compileDebugJavaWithJavac UP-TO-DATE
+> Task :react-native-keychain:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :react-native-safe-area-context:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :react-native-safe-area-context:generateDebugBuildConfig UP-TO-DATE
+> Task :react-native-safe-area-context:generateDebugResources UP-TO-DATE
+> Task :react-native-safe-area-context:packageDebugResources UP-TO-DATE
+> Task :react-native-safe-area-context:parseDebugLocalResources UP-TO-DATE
+> Task :react-native-safe-area-context:generateDebugRFile UP-TO-DATE
+> Task :react-native-safe-area-context:compileDebugKotlin UP-TO-DATE
+> Task :react-native-safe-area-context:javaPreCompileDebug UP-TO-DATE
+> Task :react-native-safe-area-context:compileDebugJavaWithJavac UP-TO-DATE
+> Task :react-native-safe-area-context:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :react-native-screens:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :react-native-screens:generateDebugBuildConfig UP-TO-DATE
+> Task :react-native-screens:generateDebugResources UP-TO-DATE
+> Task :react-native-screens:packageDebugResources UP-TO-DATE
+> Task :react-native-screens:parseDebugLocalResources UP-TO-DATE
+> Task :react-native-screens:generateDebugRFile UP-TO-DATE
+> Task :react-native-screens:compileDebugKotlin UP-TO-DATE
+> Task :react-native-screens:javaPreCompileDebug UP-TO-DATE
+> Task :react-native-screens:compileDebugJavaWithJavac UP-TO-DATE
+> Task :react-native-screens:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :react-native-svg:generateDebugBuildConfig UP-TO-DATE
+> Task :react-native-svg:generateDebugResources UP-TO-DATE
+> Task :react-native-svg:packageDebugResources UP-TO-DATE
+> Task :react-native-svg:parseDebugLocalResources UP-TO-DATE
+> Task :react-native-svg:generateDebugRFile UP-TO-DATE
+> Task :react-native-svg:javaPreCompileDebug UP-TO-DATE
+> Task :react-native-svg:compileDebugJavaWithJavac UP-TO-DATE
+> Task :react-native-svg:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :sayem314_react-native-keep-awake:generateDebugBuildConfig UP-TO-DATE
+> Task :sayem314_react-native-keep-awake:generateDebugResources UP-TO-DATE
+> Task :sayem314_react-native-keep-awake:packageDebugResources UP-TO-DATE
+> Task :sayem314_react-native-keep-awake:parseDebugLocalResources UP-TO-DATE
+> Task :sayem314_react-native-keep-awake:generateDebugRFile UP-TO-DATE
+> Task :sayem314_react-native-keep-awake:javaPreCompileDebug UP-TO-DATE
+> Task :sayem314_react-native-keep-awake:compileDebugJavaWithJavac UP-TO-DATE
+> Task :sayem314_react-native-keep-awake:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :react-native-keychain:generateDebugAssets UP-TO-DATE
+> Task :react-native-keychain:mergeDebugAssets UP-TO-DATE
+> Task :react-native-safe-area-context:generateDebugAssets UP-TO-DATE
+> Task :react-native-safe-area-context:mergeDebugAssets UP-TO-DATE
+> Task :react-native-screens:generateDebugAssets UP-TO-DATE
+> Task :react-native-screens:mergeDebugAssets UP-TO-DATE
+> Task :react-native-svg:generateDebugAssets UP-TO-DATE
+> Task :react-native-svg:mergeDebugAssets UP-TO-DATE
+> Task :sayem314_react-native-keep-awake:generateDebugAssets UP-TO-DATE
+> Task :sayem314_react-native-keep-awake:mergeDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets UP-TO-DATE
+> Task :app:compressDebugAssets UP-TO-DATE
+> Task :app:generateDebugGlobalSynthetics UP-TO-DATE
+> Task :react-native-keychain:processDebugJavaRes UP-TO-DATE
+> Task :react-native-safe-area-context:processDebugJavaRes UP-TO-DATE
+> Task :react-native-screens:processDebugJavaRes UP-TO-DATE
+> Task :react-native-svg:processDebugJavaRes NO-SOURCE
+> Task :sayem314_react-native-keep-awake:processDebugJavaRes NO-SOURCE
+> Task :app:checkDebugDuplicateClasses UP-TO-DATE
+> Task :app:desugarDebugFileDependencies UP-TO-DATE
+> Task :app:mergeExtDexDebug UP-TO-DATE
+> Task :react-native-keychain:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :react-native-safe-area-context:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :react-native-screens:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :sayem314_react-native-keep-awake:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :react-native-svg:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :react-native-keychain:writeDebugAarMetadata UP-TO-DATE
+> Task :react-native-safe-area-context:writeDebugAarMetadata UP-TO-DATE
+> Task :react-native-screens:writeDebugAarMetadata UP-TO-DATE
+> Task :react-native-svg:writeDebugAarMetadata UP-TO-DATE
+> Task :sayem314_react-native-keep-awake:writeDebugAarMetadata UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:compileDebugNavigationResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :react-native-keychain:extractDeepLinksDebug UP-TO-DATE
+> Task :react-native-keychain:processDebugManifest UP-TO-DATE
+> Task :react-native-safe-area-context:extractDeepLinksDebug UP-TO-DATE
+> Task :react-native-safe-area-context:processDebugManifest UP-TO-DATE
+> Task :react-native-screens:extractDeepLinksDebug UP-TO-DATE
+> Task :react-native-screens:processDebugManifest UP-TO-DATE
+> Task :react-native-svg:extractDeepLinksDebug UP-TO-DATE
+> Task :react-native-svg:processDebugManifest UP-TO-DATE
+> Task :sayem314_react-native-keep-awake:extractDeepLinksDebug UP-TO-DATE
+> Task :sayem314_react-native-keep-awake:processDebugManifest UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :react-native-keychain:mapDebugSourceSetPaths UP-TO-DATE
+> Task :react-native-keychain:compileDebugLibraryResources UP-TO-DATE
+> Task :react-native-safe-area-context:mapDebugSourceSetPaths UP-TO-DATE
+> Task :react-native-safe-area-context:compileDebugLibraryResources UP-TO-DATE
+> Task :react-native-screens:mapDebugSourceSetPaths UP-TO-DATE
+> Task :react-native-screens:compileDebugLibraryResources UP-TO-DATE
+> Task :react-native-svg:mapDebugSourceSetPaths UP-TO-DATE
+> Task :react-native-svg:compileDebugLibraryResources UP-TO-DATE
+> Task :sayem314_react-native-keep-awake:mapDebugSourceSetPaths UP-TO-DATE
+> Task :sayem314_react-native-keep-awake:compileDebugLibraryResources UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+
+> Task :app:compileDebugKotlin
+w: file:///C:/AS/SMF/qr-display-app/android/app/src/main/java/com/smartattendance/qrdisplay/MainActivity.kt:21:7 'constructor(activity: ReactActivity, mainComponentName: String, fabricEnabled: Boolean): DefaultReactActivityDelegate' is deprecated. Creating DefaultReactActivityDelegate with flags is deprecated.
+
+> Task :app:configureCMakeDebug[arm64-v8a]
+> Task :app:compileDebugJavaWithJavac
+> Task :app:processDebugJavaRes
+> Task :app:mergeLibDexDebug
+> Task :app:dexBuilderDebug
+> Task :app:mergeProjectDexDebug
+
+> Task :app:buildCMakeDebug[arm64-v8a]
+C/C++: ninja: Entering directory `C:\AS\SMF\qr-display-app\android\app\.cxx\Debug\4p1u2c2l\arm64-v8a'
+C/C++: ld.lld: error: undefined symbol: std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>::~basic_string()
+C/C++: >>> referenced by EventEmitters.cpp:17 (C:/AS/SMF/qr-display-app/node_modules/react-native-safe-area-context/android/build/generated/source/codegen/jni/react/renderer/components/safeareacontext/EventEmitters.cpp:17)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/608adbbc1f6debfc0a3fc517fe434713/jni/react/renderer/components/safeareacontext/EventEmitters.cpp.o:(facebook::react::RNCSafeAreaProviderEventEmitter::onInsetsChange(facebook::react::RNCSafeAreaProviderEventEmitter::OnInsetsChange) const)
+C/C++: >>> referenced by EventEmitters.cpp:17 (C:/AS/SMF/qr-display-app/node_modules/react-native-safe-area-context/android/build/generated/source/codegen/jni/react/renderer/components/safeareacontext/EventEmitters.cpp:17)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/608adbbc1f6debfc0a3fc517fe434713/jni/react/renderer/components/safeareacontext/EventEmitters.cpp.o:(facebook::react::RNCSafeAreaProviderEventEmitter::onInsetsChange(facebook::react::RNCSafeAreaProviderEventEmitter::OnInsetsChange) const)
+C/C++: >>> referenced by safeareacontext-generated.cpp:22 (C:/AS/SMF/qr-display-app/node_modules/react-native-safe-area-context/android/build/generated/source/codegen/jni/safeareacontext-generated.cpp:22)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/c56fae5fbbeaf9461750de64cbfba2af/build/generated/source/codegen/jni/safeareacontext-generated.cpp.o:(facebook::react::NativeSafeAreaContextSpecJSI::NativeSafeAreaContextSpecJSI(facebook::react::JavaTurboModule::InitParams const&))
+C/C++: >>> referenced 67 more times
+C/C++: ld.lld: error: undefined symbol: std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>::__init(char const*, unsigned long)
+C/C++: >>> referenced by string:954 (C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/string:954)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/608adbbc1f6debfc0a3fc517fe434713/jni/react/renderer/components/safeareacontext/EventEmitters.cpp.o:(std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>::basic_string[abi:ne180000]<0>(char const*))
+C/C++: ld.lld: error: undefined symbol: operator delete(void*)
+C/C++: >>> referenced by function.h:250 (C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__functional/function.h:250)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/608adbbc1f6debfc0a3fc517fe434713/jni/react/renderer/components/safeareacontext/EventEmitters.cpp.o:(std::__ndk1::__function::__func<facebook::react::RNCSafeAreaProviderEventEmitter::onInsetsChange(facebook::react::RNCSafeAreaProviderEventEmitter::OnInsetsChange) const::$_0, std::__ndk1::allocator<facebook::react::RNCSafeAreaProviderEventEmitter::onInsetsChange(facebook::react::RNCSafeAreaProviderEventEmitter::OnInsetsChange) const::$_0>, facebook::jsi::Value (facebook::jsi::Runtime&)>::~__func())
+C/C++: >>> referenced by safeareacontext.h:22 (C:/AS/SMF/qr-display-app/node_modules/react-native-safe-area-context/android/build/generated/source/codegen/jni/safeareacontext.h:22)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/c56fae5fbbeaf9461750de64cbfba2af/build/generated/source/codegen/jni/safeareacontext-generated.cpp.o:(facebook::react::NativeSafeAreaContextSpecJSI::~NativeSafeAreaContextSpecJSI())
+C/C++: >>> referenced by unique_ptr.h:601 (C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/unique_ptr.h:601)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/d06e32d2fe667df473094801409d3766/react/renderer/components/safeareacontext/ComponentDescriptors.cpp.o:(std::__ndk1::__unique_if<facebook::react::ConcreteComponentDescriptor<facebook::react::ConcreteViewShadowNode<&facebook::react::RNCSafeAreaProviderComponentName.<char const at offset 0>, facebook::react::RNCSafeAreaProviderProps, facebook::react::RNCSafeAreaProviderEventEmitter, facebook::react::StateData>> const>::__unique_single std::__ndk1::make_unique[abi:ne180000]<facebook::react::ConcreteComponentDescriptor<facebook::react::ConcreteViewShadowNode<&facebook::react::RNCSafeAreaProviderComponentName.<char const at offset 0>, facebook::react::RNCSafeAreaProviderProps, facebook::react::RNCSafeAreaProviderEventEmitter, facebook::react::StateData>> const, facebook::react::ComponentDescriptorParameters const&>(facebook::react::ComponentDescriptorParameters const&))
+C/C++: >>> referenced 26 more times
+C/C++: ld.lld: error: undefined symbol: vtable for __cxxabiv1::__class_type_info
+C/C++: >>> referenced by EventEmitters.cpp
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/608adbbc1f6debfc0a3fc517fe434713/jni/react/renderer/components/safeareacontext/EventEmitters.cpp.o:(typeinfo for std::__ndk1::__function::__base<facebook::jsi::Value (facebook::jsi::Runtime&)>)
+C/C++: >>> referenced by EventEmitters.cpp
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/608adbbc1f6debfc0a3fc517fe434713/jni/react/renderer/components/safeareacontext/EventEmitters.cpp.o:(typeinfo for facebook::react::RNCSafeAreaProviderEventEmitter::onInsetsChange(facebook::react::RNCSafeAreaProviderEventEmitter::OnInsetsChange) const::$_0)
+C/C++: >>> referenced by safeareacontext-generated.cpp
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/c56fae5fbbeaf9461750de64cbfba2af/build/generated/source/codegen/jni/safeareacontext-generated.cpp.o:(typeinfo for std::__ndk1::__function::__base<facebook::jsi::Value (facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long)>)
+C/C++: >>> referenced 3 more times
+C/C++: >>> the vtable symbol may be undefined because the class is missing its key function (see https://lld.llvm.org/missingkeyfunction)
+C/C++: ld.lld: error: undefined symbol: vtable for __cxxabiv1::__si_class_type_info
+C/C++: >>> referenced by EventEmitters.cpp
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/608adbbc1f6debfc0a3fc517fe434713/jni/react/renderer/components/safeareacontext/EventEmitters.cpp.o:(typeinfo for std::__ndk1::__function::__func<facebook::react::RNCSafeAreaProviderEventEmitter::onInsetsChange(facebook::react::RNCSafeAreaProviderEventEmitter::OnInsetsChange) const::$_0, std::__ndk1::allocator<facebook::react::RNCSafeAreaProviderEventEmitter::onInsetsChange(facebook::react::RNCSafeAreaProviderEventEmitter::OnInsetsChange) const::$_0>, facebook::jsi::Value (facebook::jsi::Runtime&)>)
+C/C++: >>> referenced by safeareacontext-generated.cpp
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/c56fae5fbbeaf9461750de64cbfba2af/build/generated/source/codegen/jni/safeareacontext-generated.cpp.o:(typeinfo for facebook::react::NativeSafeAreaContextSpecJSI)
+C/C++: >>> referenced by safeareacontext-generated.cpp
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/c56fae5fbbeaf9461750de64cbfba2af/build/generated/source/codegen/jni/safeareacontext-generated.cpp.o:(typeinfo for std::__ndk1::__shared_ptr_emplace<facebook::react::NativeSafeAreaContextSpecJSI, std::__ndk1::allocator<facebook::react::NativeSafeAreaContextSpecJSI>>)
+C/C++: >>> referenced 17 more times
+C/C++: >>> the vtable symbol may be undefined because the class is missing its key function (see https://lld.llvm.org/missingkeyfunction)
+C/C++: ld.lld: error: undefined symbol: __cxa_pure_virtual
+C/C++: >>> referenced by EventEmitters.cpp
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/608adbbc1f6debfc0a3fc517fe434713/jni/react/renderer/components/safeareacontext/EventEmitters.cpp.o:(vtable for std::__ndk1::__function::__base<facebook::jsi::Value (facebook::jsi::Runtime&)>)
+C/C++: >>> referenced by EventEmitters.cpp
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/608adbbc1f6debfc0a3fc517fe434713/jni/react/renderer/components/safeareacontext/EventEmitters.cpp.o:(vtable for std::__ndk1::__function::__base<facebook::jsi::Value (facebook::jsi::Runtime&)>)
+C/C++: >>> referenced by EventEmitters.cpp
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/608adbbc1f6debfc0a3fc517fe434713/jni/react/renderer/components/safeareacontext/EventEmitters.cpp.o:(vtable for std::__ndk1::__function::__base<facebook::jsi::Value (facebook::jsi::Runtime&)>)
+C/C++: >>> referenced 22 more times
+C/C++: ld.lld: error: undefined symbol: __cxa_guard_acquire
+C/C++: >>> referenced by Props.cpp:31 (C:/AS/SMF/qr-display-app/node_modules/react-native-safe-area-context/android/build/generated/source/codegen/jni/react/renderer/components/safeareacontext/Props.cpp:31)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(facebook::react::RNCSafeAreaProviderProps::getDiffProps(facebook::react::Props const*) const)
+C/C++: >>> referenced by Props.cpp:59 (C:/AS/SMF/qr-display-app/node_modules/react-native-safe-area-context/android/build/generated/source/codegen/jni/react/renderer/components/safeareacontext/Props.cpp:59)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(facebook::react::RNCSafeAreaViewProps::getDiffProps(facebook::react::Props const*) const)
+C/C++: >>> referenced by ConcreteShadowNode.h:116 (C:/Users/KASARAPU ROHINI/.gradle/caches/9.4.1/transforms/73ec3f6a28ea02ef884b8a9b5a346e8c/transformed/react-android-0.88.1-debug/prefab/modules/reactnative/include/react/renderer/core/ConcreteShadowNode.h:116)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/d06e32d2fe667df473094801409d3766/react/renderer/components/safeareacontext/ComponentDescriptors.cpp.o:(facebook::react::ConcreteShadowNode<&facebook::react::RNCSafeAreaProviderComponentName.<char const at offset 0>, facebook::react::YogaLayoutableShadowNode, facebook::react::RNCSafeAreaProviderProps, facebook::react::RNCSafeAreaProviderEventEmitter, facebook::react::StateData>::defaultSharedProps())
+C/C++: ld.lld: error: undefined symbol: __cxa_guard_release
+C/C++: >>> referenced by Props.cpp:31 (C:/AS/SMF/qr-display-app/node_modules/react-native-safe-area-context/android/build/generated/source/codegen/jni/react/renderer/components/safeareacontext/Props.cpp:31)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(facebook::react::RNCSafeAreaProviderProps::getDiffProps(facebook::react::Props const*) const)
+C/C++: >>> referenced by Props.cpp:59 (C:/AS/SMF/qr-display-app/node_modules/react-native-safe-area-context/android/build/generated/source/codegen/jni/react/renderer/components/safeareacontext/Props.cpp:59)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(facebook::react::RNCSafeAreaViewProps::getDiffProps(facebook::react::Props const*) const)
+C/C++: >>> referenced by ConcreteShadowNode.h:116 (C:/Users/KASARAPU ROHINI/.gradle/caches/9.4.1/transforms/73ec3f6a28ea02ef884b8a9b5a346e8c/transformed/react-android-0.88.1-debug/prefab/modules/reactnative/include/react/renderer/core/ConcreteShadowNode.h:116)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/d06e32d2fe667df473094801409d3766/react/renderer/components/safeareacontext/ComponentDescriptors.cpp.o:(facebook::react::ConcreteShadowNode<&facebook::react::RNCSafeAreaProviderComponentName.<char const at offset 0>, facebook::react::YogaLayoutableShadowNode, facebook::react::RNCSafeAreaProviderProps, facebook::react::RNCSafeAreaProviderEventEmitter, facebook::react::StateData>::defaultSharedProps())
+C/C++: ld.lld: error: undefined symbol: __cxa_guard_abort
+C/C++: >>> referenced by Props.cpp:31 (C:/AS/SMF/qr-display-app/node_modules/react-native-safe-area-context/android/build/generated/source/codegen/jni/react/renderer/components/safeareacontext/Props.cpp:31)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(facebook::react::RNCSafeAreaProviderProps::getDiffProps(facebook::react::Props const*) const)
+C/C++: >>> referenced by Props.cpp:59 (C:/AS/SMF/qr-display-app/node_modules/react-native-safe-area-context/android/build/generated/source/codegen/jni/react/renderer/components/safeareacontext/Props.cpp:59)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(facebook::react::RNCSafeAreaViewProps::getDiffProps(facebook::react::Props const*) const)
+C/C++: >>> referenced by ConcreteShadowNode.h:116 (C:/Users/KASARAPU ROHINI/.gradle/caches/9.4.1/transforms/73ec3f6a28ea02ef884b8a9b5a346e8c/transformed/react-android-0.88.1-debug/prefab/modules/reactnative/include/react/renderer/core/ConcreteShadowNode.h:116)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/d06e32d2fe667df473094801409d3766/react/renderer/components/safeareacontext/ComponentDescriptors.cpp.o:(facebook::react::ConcreteShadowNode<&facebook::react::RNCSafeAreaProviderComponentName.<char const at offset 0>, facebook::react::YogaLayoutableShadowNode, facebook::react::RNCSafeAreaProviderProps, facebook::react::RNCSafeAreaProviderEventEmitter, facebook::react::StateData>::defaultSharedProps())
+C/C++: ld.lld: error: undefined symbol: operator new(unsigned long)
+C/C++: >>> referenced by unique_ptr.h:601 (C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/unique_ptr.h:601)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/d06e32d2fe667df473094801409d3766/react/renderer/components/safeareacontext/ComponentDescriptors.cpp.o:(std::__ndk1::__unique_if<facebook::react::ConcreteComponentDescriptor<facebook::react::ConcreteViewShadowNode<&facebook::react::RNCSafeAreaProviderComponentName.<char const at offset 0>, facebook::react::RNCSafeAreaProviderProps, facebook::react::RNCSafeAreaProviderEventEmitter, facebook::react::StateData>> const>::__unique_single std::__ndk1::make_unique[abi:ne180000]<facebook::react::ConcreteComponentDescriptor<facebook::react::ConcreteViewShadowNode<&facebook::react::RNCSafeAreaProviderComponentName.<char const at offset 0>, facebook::react::RNCSafeAreaProviderProps, facebook::react::RNCSafeAreaProviderEventEmitter, facebook::react::StateData>> const, facebook::react::ComponentDescriptorParameters const&>(facebook::react::ComponentDescriptorParameters const&))
+C/C++: >>> referenced by unique_ptr.h:601 (C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/unique_ptr.h:601)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8e3011bb995dc1afd3dfc6a7eb80b4ec/renderer/components/safeareacontext/RNCSafeAreaViewShadowNode.cpp.o:(std::__ndk1::__unique_if<facebook::yoga::SmallValueBuffer<4ul>::Overflow>::__unique_single std::__ndk1::make_unique[abi:ne180000]<facebook::yoga::SmallValueBuffer<4ul>::Overflow>())
+C/C++: >>> referenced by new:271 (C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/new:271)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8e3011bb995dc1afd3dfc6a7eb80b4ec/renderer/components/safeareacontext/RNCSafeAreaViewShadowNode.cpp.o:(void* std::__ndk1::__libcpp_operator_new[abi:ne180000]<unsigned long>(unsigned long))
+C/C++: ld.lld: error: undefined symbol: __cxa_begin_catch
+C/C++: >>> referenced by propsConversions.h:187 (C:/Users/KASARAPU ROHINI/.gradle/caches/9.4.1/transforms/73ec3f6a28ea02ef884b8a9b5a346e8c/transformed/react-android-0.88.1-debug/prefab/modules/reactnative/include/react/renderer/core/propsConversions.h:187)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(facebook::react::RNCSafeAreaViewMode facebook::react::convertRawProp<facebook::react::RNCSafeAreaViewMode, facebook::react::RNCSafeAreaViewMode>(facebook::react::PropsParserContext const&, facebook::react::RawProps const&, char const*, facebook::react::RNCSafeAreaViewMode const&, facebook::react::RNCSafeAreaViewMode const&))
+C/C++: >>> referenced by propsConversions.h:187 (C:/Users/KASARAPU ROHINI/.gradle/caches/9.4.1/transforms/73ec3f6a28ea02ef884b8a9b5a346e8c/transformed/react-android-0.88.1-debug/prefab/modules/reactnative/include/react/renderer/core/propsConversions.h:187)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(facebook::react::RNCSafeAreaViewEdgesStruct facebook::react::convertRawProp<facebook::react::RNCSafeAreaViewEdgesStruct, facebook::react::RNCSafeAreaViewEdgesStruct>(facebook::react::PropsParserContext const&, facebook::react::RawProps const&, char const*, facebook::react::RNCSafeAreaViewEdgesStruct const&, facebook::react::RNCSafeAreaViewEdgesStruct const&))
+C/C++: >>> referenced by propsConversions.h:187 (C:/Users/KASARAPU ROHINI/.gradle/caches/9.4.1/transforms/73ec3f6a28ea02ef884b8a9b5a346e8c/transformed/react-android-0.88.1-debug/prefab/modules/reactnative/include/react/renderer/core/propsConversions.h:187)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(facebook::react::RNCSafeAreaViewCornerAdaptation facebook::react::convertRawProp<facebook::react::RNCSafeAreaViewCornerAdaptation, facebook::react::RNCSafeAreaViewCornerAdaptation>(facebook::react::PropsParserContext const&, facebook::react::RawProps const&, char const*, facebook::react::RNCSafeAreaViewCornerAdaptation const&, facebook::react::RNCSafeAreaViewCornerAdaptation const&))
+C/C++: >>> referenced 2 more times
+C/C++: ld.lld: error: undefined symbol: __cxa_end_catch
+C/C++: >>> referenced by propsConversions.h:192 (C:/Users/KASARAPU ROHINI/.gradle/caches/9.4.1/transforms/73ec3f6a28ea02ef884b8a9b5a346e8c/transformed/react-android-0.88.1-debug/prefab/modules/reactnative/include/react/renderer/core/propsConversions.h:192)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(facebook::react::RNCSafeAreaViewMode facebook::react::convertRawProp<facebook::react::RNCSafeAreaViewMode, facebook::react::RNCSafeAreaViewMode>(facebook::react::PropsParserContext const&, facebook::react::RawProps const&, char const*, facebook::react::RNCSafeAreaViewMode const&, facebook::react::RNCSafeAreaViewMode const&))
+C/C++: >>> referenced by propsConversions.h:192 (C:/Users/KASARAPU ROHINI/.gradle/caches/9.4.1/transforms/73ec3f6a28ea02ef884b8a9b5a346e8c/transformed/react-android-0.88.1-debug/prefab/modules/reactnative/include/react/renderer/core/propsConversions.h:192)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(facebook::react::RNCSafeAreaViewMode facebook::react::convertRawProp<facebook::react::RNCSafeAreaViewMode, facebook::react::RNCSafeAreaViewMode>(facebook::react::PropsParserContext const&, facebook::react::RawProps const&, char const*, facebook::react::RNCSafeAreaViewMode const&, facebook::react::RNCSafeAreaViewMode const&))
+C/C++: >>> referenced by propsConversions.h:192 (C:/Users/KASARAPU ROHINI/.gradle/caches/9.4.1/transforms/73ec3f6a28ea02ef884b8a9b5a346e8c/transformed/react-android-0.88.1-debug/prefab/modules/reactnative/include/react/renderer/core/propsConversions.h:192)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(facebook::react::RNCSafeAreaViewEdgesStruct facebook::react::convertRawProp<facebook::react::RNCSafeAreaViewEdgesStruct, facebook::react::RNCSafeAreaViewEdgesStruct>(facebook::react::PropsParserContext const&, facebook::react::RawProps const&, char const*, facebook::react::RNCSafeAreaViewEdgesStruct const&, facebook::react::RNCSafeAreaViewEdgesStruct const&))
+C/C++: >>> referenced 5 more times
+C/C++: ld.lld: error: undefined symbol: std::__ndk1::__next_prime(unsigned long)
+C/C++: >>> referenced by __hash_table:1657 (C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__hash_table:1657)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/c56fae5fbbeaf9461750de64cbfba2af/build/generated/source/codegen/jni/safeareacontext-generated.cpp.o:(void std::__ndk1::__hash_table<std::__ndk1::__hash_value_type<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>, facebook::react::TurboModule::MethodMetadata>, std::__ndk1::__unordered_map_hasher<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>, std::__ndk1::__hash_value_type<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>, facebook::react::TurboModule::MethodMetadata>, std::__ndk1::hash<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>>, std::__ndk1::equal_to<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>>, true>, std::__ndk1::__unordered_map_equal<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>, std::__ndk1::__hash_value_type<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>, facebook::react::TurboModule::MethodMetadata>, std::__ndk1::equal_to<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>>, std::__ndk1::hash<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>>, true>, std::__ndk1::allocator<std::__ndk1::__hash_value_type<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>, facebook::react::TurboModule::MethodMetadata>>>::__rehash<true>(unsigned long))
+C/C++: >>> referenced by __hash_table:1665 (C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__hash_table:1665)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/c56fae5fbbeaf9461750de64cbfba2af/build/generated/source/codegen/jni/safeareacontext-generated.cpp.o:(void std::__ndk1::__hash_table<std::__ndk1::__hash_value_type<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>, facebook::react::TurboModule::MethodMetadata>, std::__ndk1::__unordered_map_hasher<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>, std::__ndk1::__hash_value_type<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>, facebook::react::TurboModule::MethodMetadata>, std::__ndk1::hash<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>>, std::__ndk1::equal_to<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>>, true>, std::__ndk1::__unordered_map_equal<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>, std::__ndk1::__hash_value_type<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>, facebook::react::TurboModule::MethodMetadata>, std::__ndk1::equal_to<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>>, std::__ndk1::hash<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>>, true>, std::__ndk1::allocator<std::__ndk1::__hash_value_type<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>, facebook::react::TurboModule::MethodMetadata>>>::__rehash<true>(unsigned long))
+C/C++: >>> referenced by __hash_table:1657 (C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__hash_table:1657)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(void std::__ndk1::__hash_table<std::__ndk1::__hash_value_type<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>, facebook::react::RawValue>, std::__ndk1::__unordered_map_hasher<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>, std::__ndk1::__hash_value_type<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>, facebook::react::RawValue>, std::__ndk1::hash<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>>, std::__ndk1::equal_to<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>>, true>, std::__ndk1::__unordered_map_equal<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>, std::__ndk1::__hash_value_type<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>, facebook::react::RawValue>, std::__ndk1::equal_to<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>>, std::__ndk1::hash<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>>, true>, std::__ndk1::allocator<std::__ndk1::__hash_value_type<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>, facebook::react::RawValue>>>::__rehash<true>(unsigned long))
+C/C++: >>> referenced 1 more times
+C/C++: ld.lld: error: undefined symbol: std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>::basic_string(std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>> const&)
+C/C++: >>> referenced by RNCSafeAreaViewShadowNode.cpp:92 (C:/AS/SMF/qr-display-app/node_modules/react-native-safe-area-context/common/cpp/react/renderer/components/safeareacontext/RNCSafeAreaViewShadowNode.cpp:92)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8e3011bb995dc1afd3dfc6a7eb80b4ec/renderer/components/safeareacontext/RNCSafeAreaViewShadowNode.cpp.o:(facebook::react::RNCSafeAreaViewShadowNode::adjustLayoutWithState())
+C/C++: >>> referenced by RNCSafeAreaViewShadowNode.cpp:94 (C:/AS/SMF/qr-display-app/node_modules/react-native-safe-area-context/common/cpp/react/renderer/components/safeareacontext/RNCSafeAreaViewShadowNode.cpp:94)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8e3011bb995dc1afd3dfc6a7eb80b4ec/renderer/components/safeareacontext/RNCSafeAreaViewShadowNode.cpp.o:(facebook::react::RNCSafeAreaViewShadowNode::adjustLayoutWithState())
+C/C++: >>> referenced by RNCSafeAreaViewShadowNode.cpp:96 (C:/AS/SMF/qr-display-app/node_modules/react-native-safe-area-context/common/cpp/react/renderer/components/safeareacontext/RNCSafeAreaViewShadowNode.cpp:96)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8e3011bb995dc1afd3dfc6a7eb80b4ec/renderer/components/safeareacontext/RNCSafeAreaViewShadowNode.cpp.o:(facebook::react::RNCSafeAreaViewShadowNode::adjustLayoutWithState())
+C/C++: >>> referenced 12 more times
+C/C++: ld.lld: error: undefined symbol: std::__ndk1::__shared_weak_count::~__shared_weak_count()
+C/C++: >>> referenced by shared_ptr.h:263 (C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:263)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/c56fae5fbbeaf9461750de64cbfba2af/build/generated/source/codegen/jni/safeareacontext-generated.cpp.o:(std::__ndk1::__shared_ptr_emplace<facebook::react::NativeSafeAreaContextSpecJSI, std::__ndk1::allocator<facebook::react::NativeSafeAreaContextSpecJSI>>::__shared_ptr_emplace[abi:ne180000]<facebook::react::JavaTurboModule::InitParams const&, std::__ndk1::allocator<facebook::react::NativeSafeAreaContextSpecJSI>, 0>(std::__ndk1::allocator<facebook::react::NativeSafeAreaContextSpecJSI>, facebook::react::JavaTurboModule::InitParams const&))
+C/C++: >>> referenced by shared_ptr.h:246 (C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:246)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/c56fae5fbbeaf9461750de64cbfba2af/build/generated/source/codegen/jni/safeareacontext-generated.cpp.o:(std::__ndk1::__shared_ptr_emplace<facebook::react::NativeSafeAreaContextSpecJSI, std::__ndk1::allocator<facebook::react::NativeSafeAreaContextSpecJSI>>::~__shared_ptr_emplace())
+C/C++: >>> referenced by shared_ptr.h:263 (C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:263)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/d06e32d2fe667df473094801409d3766/react/renderer/components/safeareacontext/ComponentDescriptors.cpp.o:(std::__ndk1::__shared_ptr_emplace<facebook::react::ConcreteViewShadowNode<&facebook::react::RNCSafeAreaProviderComponentName.<char const at offset 0>, facebook::react::RNCSafeAreaProviderProps, facebook::react::RNCSafeAreaProviderEventEmitter, facebook::react::StateData>, std::__ndk1::allocator<facebook::react::ConcreteViewShadowNode<&facebook::react::RNCSafeAreaProviderComponentName.<char const at offset 0>, facebook::react::RNCSafeAreaProviderProps, facebook::react::RNCSafeAreaProviderEventEmitter, facebook::react::StateData>>>::__shared_ptr_emplace[abi:ne180000]<facebook::react::ShadowNodeFragment const&, std::__ndk1::shared_ptr<facebook::react::ShadowNodeFamily> const&, facebook::react::ShadowNodeTraits, std::__ndk1::allocator<facebook::react::ConcreteViewShadowNode<&facebook::react::RNCSafeAreaProviderComponentName.<char const at offset 0>, facebook::react::RNCSafeAreaProviderProps, facebook::react::RNCSafeAreaProviderEventEmitter, facebook::react::StateData>>, 0>(std::__ndk1::allocator<facebook::react::ConcreteViewShadowNode<&facebook::react::RNCSafeAreaProviderComponentName.<char const at offset 0>, facebook::react::RNCSafeAreaProviderProps, facebook::react::RNCSafeAreaProviderEventEmitter, facebook::react::StateData>>, facebook::react::ShadowNodeFragment const&, std::__ndk1::shared_ptr<facebook::react::ShadowNodeFamily> const&, facebook::react::ShadowNodeTraits&&))
+C/C++: >>> referenced 14 more times
+C/C++: ld.lld: error: undefined symbol: __cxa_allocate_exception
+C/C++: >>> referenced by variant:287 (C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/variant:287)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(std::__ndk1::__throw_bad_variant_access[abi:ne180000]())
+C/C++: >>> referenced by Exception.h:50 (C:/Users/KASARAPU ROHINI/.gradle/caches/9.4.1/transforms/73ec3f6a28ea02ef884b8a9b5a346e8c/transformed/react-android-0.88.1-debug/prefab/modules/reactnative/include/folly/lang/Exception.h:50)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(void folly::throw_exception<folly::TypeError>(folly::TypeError&&))
+C/C++: >>> referenced by stdexcept:249 (C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/stdexcept:249)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8e3011bb995dc1afd3dfc6a7eb80b4ec/renderer/components/safeareacontext/RNCSafeAreaViewShadowNode.cpp.o:(std::__ndk1::__throw_out_of_range[abi:ne180000](char const*))
+C/C++: >>> referenced 2 more times
+C/C++: ld.lld: error: undefined symbol: typeinfo for std::bad_variant_access
+C/C++: >>> referenced by variant:287 (C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/variant:287)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(std::__ndk1::__throw_bad_variant_access[abi:ne180000]())
+C/C++: >>> referenced by variant:287 (C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/variant:287)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(std::__ndk1::__throw_bad_variant_access[abi:ne180000]())
+C/C++: ld.lld: error: undefined symbol: __cxa_throw
+C/C++: >>> referenced by variant:287 (C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/variant:287)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(std::__ndk1::__throw_bad_variant_access[abi:ne180000]())
+C/C++: >>> referenced by Exception.h:50 (C:/Users/KASARAPU ROHINI/.gradle/caches/9.4.1/transforms/73ec3f6a28ea02ef884b8a9b5a346e8c/transformed/react-android-0.88.1-debug/prefab/modules/reactnative/include/folly/lang/Exception.h:50)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(void folly::throw_exception<folly::TypeError>(folly::TypeError&&))
+C/C++: >>> referenced by stdexcept:249 (C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/stdexcept:249)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8e3011bb995dc1afd3dfc6a7eb80b4ec/renderer/components/safeareacontext/RNCSafeAreaViewShadowNode.cpp.o:(std::__ndk1::__throw_out_of_range[abi:ne180000](char const*))
+C/C++: >>> referenced 2 more times
+C/C++: ld.lld: error: undefined symbol: vtable for std::bad_variant_access
+C/C++: >>> referenced by variant:263 (C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/variant:263)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(std::bad_variant_access::bad_variant_access())
+C/C++: >>> referenced by variant:263 (C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/variant:263)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(std::bad_variant_access::bad_variant_access())
+C/C++: >>> the vtable symbol may be undefined because the class is missing its key function (see https://lld.llvm.org/missingkeyfunction)
+C/C++: ld.lld: error: undefined symbol: std::exception::~exception()
+C/C++: >>> referenced by variant:263 (C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/variant:263)
+C/C++: >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(std::bad_variant_access::~bad_variant_access())
+C/C++: ld.lld: error: too many errors emitted, stopping now (use --error-limit=0 to see all errors)
+
+> Task :app:mergeDebugJavaResource
+
+> Task :app:buildCMakeDebug[arm64-v8a]
+C/C++: CLANG_~1: error: linker command failed with exit code 1 (use -v to see invocation)
+C/C++: [2/40] Building CXX object ReactNativeKCKeepAwakeSpec_autolinked_build/CMakeFiles/react_codegen_ReactNativeKCKeepAwakeSpec.dir/react/renderer/components/ReactNativeKCKeepAwakeSpec/States.cpp.o
+C/C++: [3/40] Building CXX object ReactNativeKCKeepAwakeSpec_autolinked_build/CMakeFiles/react_codegen_ReactNativeKCKeepAwakeSpec.dir/react/renderer/components/ReactNativeKCKeepAwakeSpec/EventEmitters.cpp.o
+C/C++: [4/40] Building CXX object ReactNativeKCKeepAwakeSpec_autolinked_build/CMakeFiles/react_codegen_ReactNativeKCKeepAwakeSpec.dir/ReactNativeKCKeepAwakeSpec-generated.cpp.o
+C/C++: [5/40] Building CXX object rnscreens_autolinked_build/CMakeFiles/react_codegen_rnscreens.dir/f999151a2f9b00b93d79bd7925dfb696/common/cpp/react/renderer/components/rnscreens/RNSStackHeaderItemState.cpp.o
+C/C++: [6/40] Building CXX object ReactNativeKCKeepAwakeSpec_autolinked_build/CMakeFiles/react_codegen_ReactNativeKCKeepAwakeSpec.dir/react/renderer/components/ReactNativeKCKeepAwakeSpec/Props.cpp.o
+C/C++: [7/40] Building CXX object rnscreens_autolinked_build/CMakeFiles/react_codegen_rnscreens.dir/732db334ac8dbcaaf3a195065fc2a619/cpp/react/renderer/components/rnscreens/RNSScreenStackHeaderSubviewState.cpp.o
+C/C++: [8/40] Building CXX object ReactNativeKCKeepAwakeSpec_autolinked_build/CMakeFiles/react_codegen_ReactNativeKCKeepAwakeSpec.dir/react/renderer/components/ReactNativeKCKeepAwakeSpec/ShadowNodes.cpp.o
+C/C++: [9/40] Building CXX object ReactNativeKCKeepAwakeSpec_autolinked_build/CMakeFiles/react_codegen_ReactNativeKCKeepAwakeSpec.dir/react/renderer/components/ReactNativeKCKeepAwakeSpec/ComponentDescriptors.cpp.o
+C/C++: [10/40] Building CXX object rnscreens_autolinked_build/CMakeFiles/react_codegen_rnscreens.dir/f999151a2f9b00b93d79bd7925dfb696/common/cpp/react/renderer/components/rnscreens/RNSStackHeaderItemShadowNode.cpp.o
+C/C++: [11/40] Building CXX object rnscreens_autolinked_build/CMakeFiles/react_codegen_rnscreens.dir/0cb8562a4e9637fd9a91bcb1acace80a/react/renderer/components/rnscreens/RNSScreenStackHeaderSubviewShadowNode.cpp.o
+C/C++: [12/40] Building CXX object rnscreens_autolinked_build/CMakeFiles/react_codegen_rnscreens.dir/f999151a2f9b00b93d79bd7925dfb696/common/cpp/react/renderer/components/rnscreens/RNSSplitScreenShadowNode.cpp.o
+C/C++: [13/40] Building CXX object rnscreens_autolinked_build/CMakeFiles/react_codegen_rnscreens.dir/732db334ac8dbcaaf3a195065fc2a619/cpp/react/renderer/components/rnscreens/RNSStackHeaderConfigShadowNode.cpp.o
+C/C++: [14/40] Building CXX object CMakeFiles/appmodules.dir/C_/AS/SMF/qr-display-app/android/app/build/generated/autolinking/src/main/jni/autolinking.cpp.o
+C/C++: ninja: build stopped: subcommand failed.
+
+> Task :app:buildCMakeDebug[arm64-v8a] FAILED
+
+[Incubating] Problems report is available at: file:///C:/AS/SMF/qr-display-app/android/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:buildCMakeDebug[arm64-v8a]'.
+> com.android.ide.common.process.ProcessException: ninja: Entering directory `C:\AS\SMF\qr-display-app\android\app\.cxx\Debug\4p1u2c2l\arm64-v8a'
+  [0/2] Re-checking globbed directories...
+  [1/40] Linking CXX shared library C:\AS\SMF\qr-display-app\android\app\build\intermediates\cxx\Debug\4p1u2c2l\obj\arm64-v8a\libreact_codegen_safeareacontext.so
+  FAILED: C:/AS/SMF/qr-display-app/android/app/build/intermediates/cxx/Debug/4p1u2c2l/obj/arm64-v8a/libreact_codegen_safeareacontext.so 
+  cmd.exe /C "cd . && C:\Users\KASARA~1\AppData\Local\Android\Sdk\ndk\271~1.122\TOOLCH~1\llvm\prebuilt\WINDOW~1\bin\CLANG_~1.EXE --target=aarch64-none-linux-android24 --sysroot="C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot" -fPIC -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D__BIONIC_NO_PAGE_SIZE_MACRO -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -Wl,-z,max-page-size=16384 -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments -shared -Wl,-soname,libreact_codegen_safeareacontext.so -o C:\AS\SMF\qr-display-app\android\app\build\intermediates\cxx\Debug\4p1u2c2l\obj\arm64-v8a\libreact_codegen_safeareacontext.so safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8e3011bb995dc1afd3dfc6a7eb80b4ec/renderer/components/safeareacontext/RNCSafeAreaViewShadowNode.cpp.o safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/fd6e6cd8a8ee62caea7b7040c29951b7/react/renderer/components/safeareacontext/RNCSafeAreaViewState.cpp.o safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/d06e32d2fe667df473094801409d3766/react/renderer/components/safeareacontext/ComponentDescriptors.cpp.o safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/608adbbc1f6debfc0a3fc517fe434713/jni/react/renderer/components/safeareacontext/EventEmitters.cpp.o safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/608adbbc1f6debfc0a3fc517fe434713/jni/react/renderer/components/safeareacontext/ShadowNodes.cpp.o safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/States.cpp.o safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/c56fae5fbbeaf9461750de64cbfba2af/build/generated/source/codegen/jni/safeareacontext-generated.cpp.o  "C:/Users/KASARAPU ROHINI/.gradle/caches/9.4.1/transforms/d9cd681e73f552020dc6884beb2fdec5/transformed/fbjni-0.7.0/prefab/modules/fbjni/libs/android.arm64-v8a/libfbjni.so"  "C:/Users/KASARAPU ROHINI/.gradle/caches/9.4.1/transforms/73ec3f6a28ea02ef884b8a9b5a346e8c/transformed/react-android-0.88.1-debug/prefab/modules/jsi/libs/android.arm64-v8a/libjsi.so"  "C:/Users/KASARAPU ROHINI/.gradle/caches/9.4.1/transforms/73ec3f6a28ea02ef884b8a9b5a346e8c/transformed/react-android-0.88.1-debug/prefab/modules/reactnative/libs/android.arm64-v8a/libreactnative.so"  -latomic -lm && cd ."
+  ld.lld: error: undefined symbol: std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>::~basic_string()
+  >>> referenced by EventEmitters.cpp:17 (C:/AS/SMF/qr-display-app/node_modules/react-native-safe-area-context/android/build/generated/source/codegen/jni/react/renderer/components/safeareacontext/EventEmitters.cpp:17)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/608adbbc1f6debfc0a3fc517fe434713/jni/react/renderer/components/safeareacontext/EventEmitters.cpp.o:(facebook::react::RNCSafeAreaProviderEventEmitter::onInsetsChange(facebook::react::RNCSafeAreaProviderEventEmitter::OnInsetsChange) const)
+  >>> referenced by EventEmitters.cpp:17 (C:/AS/SMF/qr-display-app/node_modules/react-native-safe-area-context/android/build/generated/source/codegen/jni/react/renderer/components/safeareacontext/EventEmitters.cpp:17)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/608adbbc1f6debfc0a3fc517fe434713/jni/react/renderer/components/safeareacontext/EventEmitters.cpp.o:(facebook::react::RNCSafeAreaProviderEventEmitter::onInsetsChange(facebook::react::RNCSafeAreaProviderEventEmitter::OnInsetsChange) const)
+  >>> referenced by safeareacontext-generated.cpp:22 (C:/AS/SMF/qr-display-app/node_modules/react-native-safe-area-context/android/build/generated/source/codegen/jni/safeareacontext-generated.cpp:22)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/c56fae5fbbeaf9461750de64cbfba2af/build/generated/source/codegen/jni/safeareacontext-generated.cpp.o:(facebook::react::NativeSafeAreaContextSpecJSI::NativeSafeAreaContextSpecJSI(facebook::react::JavaTurboModule::InitParams const&))
+  >>> referenced 67 more times
+  
+  ld.lld: error: undefined symbol: std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>::__init(char const*, unsigned long)
+  >>> referenced by string:954 (C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/string:954)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/608adbbc1f6debfc0a3fc517fe434713/jni/react/renderer/components/safeareacontext/EventEmitters.cpp.o:(std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>::basic_string[abi:ne180000]<0>(char const*))
+  
+  ld.lld: error: undefined symbol: operator delete(void*)
+  >>> referenced by function.h:250 (C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__functional/function.h:250)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/608adbbc1f6debfc0a3fc517fe434713/jni/react/renderer/components/safeareacontext/EventEmitters.cpp.o:(std::__ndk1::__function::__func<facebook::react::RNCSafeAreaProviderEventEmitter::onInsetsChange(facebook::react::RNCSafeAreaProviderEventEmitter::OnInsetsChange) const::$_0, std::__ndk1::allocator<facebook::react::RNCSafeAreaProviderEventEmitter::onInsetsChange(facebook::react::RNCSafeAreaProviderEventEmitter::OnInsetsChange) const::$_0>, facebook::jsi::Value (facebook::jsi::Runtime&)>::~__func())
+  >>> referenced by safeareacontext.h:22 (C:/AS/SMF/qr-display-app/node_modules/react-native-safe-area-context/android/build/generated/source/codegen/jni/safeareacontext.h:22)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/c56fae5fbbeaf9461750de64cbfba2af/build/generated/source/codegen/jni/safeareacontext-generated.cpp.o:(facebook::react::NativeSafeAreaContextSpecJSI::~NativeSafeAreaContextSpecJSI())
+  >>> referenced by unique_ptr.h:601 (C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/unique_ptr.h:601)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/d06e32d2fe667df473094801409d3766/react/renderer/components/safeareacontext/ComponentDescriptors.cpp.o:(std::__ndk1::__unique_if<facebook::react::ConcreteComponentDescriptor<facebook::react::ConcreteViewShadowNode<&facebook::react::RNCSafeAreaProviderComponentName.<char const at offset 0>, facebook::react::RNCSafeAreaProviderProps, facebook::react::RNCSafeAreaProviderEventEmitter, facebook::react::StateData>> const>::__unique_single std::__ndk1::make_unique[abi:ne180000]<facebook::react::ConcreteComponentDescriptor<facebook::react::ConcreteViewShadowNode<&facebook::react::RNCSafeAreaProviderComponentName.<char const at offset 0>, facebook::react::RNCSafeAreaProviderProps, facebook::react::RNCSafeAreaProviderEventEmitter, facebook::react::StateData>> const, facebook::react::ComponentDescriptorParameters const&>(facebook::react::ComponentDescriptorParameters const&))
+  >>> referenced 26 more times
+  
+  ld.lld: error: undefined symbol: vtable for __cxxabiv1::__class_type_info
+  >>> referenced by EventEmitters.cpp
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/608adbbc1f6debfc0a3fc517fe434713/jni/react/renderer/components/safeareacontext/EventEmitters.cpp.o:(typeinfo for std::__ndk1::__function::__base<facebook::jsi::Value (facebook::jsi::Runtime&)>)
+  >>> referenced by EventEmitters.cpp
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/608adbbc1f6debfc0a3fc517fe434713/jni/react/renderer/components/safeareacontext/EventEmitters.cpp.o:(typeinfo for facebook::react::RNCSafeAreaProviderEventEmitter::onInsetsChange(facebook::react::RNCSafeAreaProviderEventEmitter::OnInsetsChange) const::$_0)
+  >>> referenced by safeareacontext-generated.cpp
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/c56fae5fbbeaf9461750de64cbfba2af/build/generated/source/codegen/jni/safeareacontext-generated.cpp.o:(typeinfo for std::__ndk1::__function::__base<facebook::jsi::Value (facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long)>)
+  >>> referenced 3 more times
+  >>> the vtable symbol may be undefined because the class is missing its key function (see https://lld.llvm.org/missingkeyfunction)
+  
+  ld.lld: error: undefined symbol: vtable for __cxxabiv1::__si_class_type_info
+  >>> referenced by EventEmitters.cpp
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/608adbbc1f6debfc0a3fc517fe434713/jni/react/renderer/components/safeareacontext/EventEmitters.cpp.o:(typeinfo for std::__ndk1::__function::__func<facebook::react::RNCSafeAreaProviderEventEmitter::onInsetsChange(facebook::react::RNCSafeAreaProviderEventEmitter::OnInsetsChange) const::$_0, std::__ndk1::allocator<facebook::react::RNCSafeAreaProviderEventEmitter::onInsetsChange(facebook::react::RNCSafeAreaProviderEventEmitter::OnInsetsChange) const::$_0>, facebook::jsi::Value (facebook::jsi::Runtime&)>)
+  >>> referenced by safeareacontext-generated.cpp
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/c56fae5fbbeaf9461750de64cbfba2af/build/generated/source/codegen/jni/safeareacontext-generated.cpp.o:(typeinfo for facebook::react::NativeSafeAreaContextSpecJSI)
+  >>> referenced by safeareacontext-generated.cpp
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/c56fae5fbbeaf9461750de64cbfba2af/build/generated/source/codegen/jni/safeareacontext-generated.cpp.o:(typeinfo for std::__ndk1::__shared_ptr_emplace<facebook::react::NativeSafeAreaContextSpecJSI, std::__ndk1::allocator<facebook::react::NativeSafeAreaContextSpecJSI>>)
+  >>> referenced 17 more times
+  >>> the vtable symbol may be undefined because the class is missing its key function (see https://lld.llvm.org/missingkeyfunction)
+  
+  ld.lld: error: undefined symbol: __cxa_pure_virtual
+  >>> referenced by EventEmitters.cpp
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/608adbbc1f6debfc0a3fc517fe434713/jni/react/renderer/components/safeareacontext/EventEmitters.cpp.o:(vtable for std::__ndk1::__function::__base<facebook::jsi::Value (facebook::jsi::Runtime&)>)
+  >>> referenced by EventEmitters.cpp
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/608adbbc1f6debfc0a3fc517fe434713/jni/react/renderer/components/safeareacontext/EventEmitters.cpp.o:(vtable for std::__ndk1::__function::__base<facebook::jsi::Value (facebook::jsi::Runtime&)>)
+  >>> referenced by EventEmitters.cpp
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/608adbbc1f6debfc0a3fc517fe434713/jni/react/renderer/components/safeareacontext/EventEmitters.cpp.o:(vtable for std::__ndk1::__function::__base<facebook::jsi::Value (facebook::jsi::Runtime&)>)
+  >>> referenced 22 more times
+  
+  ld.lld: error: undefined symbol: __cxa_guard_acquire
+  >>> referenced by Props.cpp:31 (C:/AS/SMF/qr-display-app/node_modules/react-native-safe-area-context/android/build/generated/source/codegen/jni/react/renderer/components/safeareacontext/Props.cpp:31)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(facebook::react::RNCSafeAreaProviderProps::getDiffProps(facebook::react::Props const*) const)
+  >>> referenced by Props.cpp:59 (C:/AS/SMF/qr-display-app/node_modules/react-native-safe-area-context/android/build/generated/source/codegen/jni/react/renderer/components/safeareacontext/Props.cpp:59)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(facebook::react::RNCSafeAreaViewProps::getDiffProps(facebook::react::Props const*) const)
+  >>> referenced by ConcreteShadowNode.h:116 (C:/Users/KASARAPU ROHINI/.gradle/caches/9.4.1/transforms/73ec3f6a28ea02ef884b8a9b5a346e8c/transformed/react-android-0.88.1-debug/prefab/modules/reactnative/include/react/renderer/core/ConcreteShadowNode.h:116)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/d06e32d2fe667df473094801409d3766/react/renderer/components/safeareacontext/ComponentDescriptors.cpp.o:(facebook::react::ConcreteShadowNode<&facebook::react::RNCSafeAreaProviderComponentName.<char const at offset 0>, facebook::react::YogaLayoutableShadowNode, facebook::react::RNCSafeAreaProviderProps, facebook::react::RNCSafeAreaProviderEventEmitter, facebook::react::StateData>::defaultSharedProps())
+  
+  ld.lld: error: undefined symbol: __cxa_guard_release
+  >>> referenced by Props.cpp:31 (C:/AS/SMF/qr-display-app/node_modules/react-native-safe-area-context/android/build/generated/source/codegen/jni/react/renderer/components/safeareacontext/Props.cpp:31)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(facebook::react::RNCSafeAreaProviderProps::getDiffProps(facebook::react::Props const*) const)
+  >>> referenced by Props.cpp:59 (C:/AS/SMF/qr-display-app/node_modules/react-native-safe-area-context/android/build/generated/source/codegen/jni/react/renderer/components/safeareacontext/Props.cpp:59)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(facebook::react::RNCSafeAreaViewProps::getDiffProps(facebook::react::Props const*) const)
+  >>> referenced by ConcreteShadowNode.h:116 (C:/Users/KASARAPU ROHINI/.gradle/caches/9.4.1/transforms/73ec3f6a28ea02ef884b8a9b5a346e8c/transformed/react-android-0.88.1-debug/prefab/modules/reactnative/include/react/renderer/core/ConcreteShadowNode.h:116)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/d06e32d2fe667df473094801409d3766/react/renderer/components/safeareacontext/ComponentDescriptors.cpp.o:(facebook::react::ConcreteShadowNode<&facebook::react::RNCSafeAreaProviderComponentName.<char const at offset 0>, facebook::react::YogaLayoutableShadowNode, facebook::react::RNCSafeAreaProviderProps, facebook::react::RNCSafeAreaProviderEventEmitter, facebook::react::StateData>::defaultSharedProps())
+  
+  ld.lld: error: undefined symbol: __cxa_guard_abort
+  >>> referenced by Props.cpp:31 (C:/AS/SMF/qr-display-app/node_modules/react-native-safe-area-context/android/build/generated/source/codegen/jni/react/renderer/components/safeareacontext/Props.cpp:31)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(facebook::react::RNCSafeAreaProviderProps::getDiffProps(facebook::react::Props const*) const)
+  >>> referenced by Props.cpp:59 (C:/AS/SMF/qr-display-app/node_modules/react-native-safe-area-context/android/build/generated/source/codegen/jni/react/renderer/components/safeareacontext/Props.cpp:59)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(facebook::react::RNCSafeAreaViewProps::getDiffProps(facebook::react::Props const*) const)
+  >>> referenced by ConcreteShadowNode.h:116 (C:/Users/KASARAPU ROHINI/.gradle/caches/9.4.1/transforms/73ec3f6a28ea02ef884b8a9b5a346e8c/transformed/react-android-0.88.1-debug/prefab/modules/reactnative/include/react/renderer/core/ConcreteShadowNode.h:116)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/d06e32d2fe667df473094801409d3766/react/renderer/components/safeareacontext/ComponentDescriptors.cpp.o:(facebook::react::ConcreteShadowNode<&facebook::react::RNCSafeAreaProviderComponentName.<char const at offset 0>, facebook::react::YogaLayoutableShadowNode, facebook::react::RNCSafeAreaProviderProps, facebook::react::RNCSafeAreaProviderEventEmitter, facebook::react::StateData>::defaultSharedProps())
+  
+  ld.lld: error: undefined symbol: operator new(unsigned long)
+  >>> referenced by unique_ptr.h:601 (C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/unique_ptr.h:601)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/d06e32d2fe667df473094801409d3766/react/renderer/components/safeareacontext/ComponentDescriptors.cpp.o:(std::__ndk1::__unique_if<facebook::react::ConcreteComponentDescriptor<facebook::react::ConcreteViewShadowNode<&facebook::react::RNCSafeAreaProviderComponentName.<char const at offset 0>, facebook::react::RNCSafeAreaProviderProps, facebook::react::RNCSafeAreaProviderEventEmitter, facebook::react::StateData>> const>::__unique_single std::__ndk1::make_unique[abi:ne180000]<facebook::react::ConcreteComponentDescriptor<facebook::react::ConcreteViewShadowNode<&facebook::react::RNCSafeAreaProviderComponentName.<char const at offset 0>, facebook::react::RNCSafeAreaProviderProps, facebook::react::RNCSafeAreaProviderEventEmitter, facebook::react::StateData>> const, facebook::react::ComponentDescriptorParameters const&>(facebook::react::ComponentDescriptorParameters const&))
+  >>> referenced by unique_ptr.h:601 (C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/unique_ptr.h:601)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8e3011bb995dc1afd3dfc6a7eb80b4ec/renderer/components/safeareacontext/RNCSafeAreaViewShadowNode.cpp.o:(std::__ndk1::__unique_if<facebook::yoga::SmallValueBuffer<4ul>::Overflow>::__unique_single std::__ndk1::make_unique[abi:ne180000]<facebook::yoga::SmallValueBuffer<4ul>::Overflow>())
+  >>> referenced by new:271 (C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/new:271)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8e3011bb995dc1afd3dfc6a7eb80b4ec/renderer/components/safeareacontext/RNCSafeAreaViewShadowNode.cpp.o:(void* std::__ndk1::__libcpp_operator_new[abi:ne180000]<unsigned long>(unsigned long))
+  
+  ld.lld: error: undefined symbol: __cxa_begin_catch
+  >>> referenced by propsConversions.h:187 (C:/Users/KASARAPU ROHINI/.gradle/caches/9.4.1/transforms/73ec3f6a28ea02ef884b8a9b5a346e8c/transformed/react-android-0.88.1-debug/prefab/modules/reactnative/include/react/renderer/core/propsConversions.h:187)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(facebook::react::RNCSafeAreaViewMode facebook::react::convertRawProp<facebook::react::RNCSafeAreaViewMode, facebook::react::RNCSafeAreaViewMode>(facebook::react::PropsParserContext const&, facebook::react::RawProps const&, char const*, facebook::react::RNCSafeAreaViewMode const&, facebook::react::RNCSafeAreaViewMode const&))
+  >>> referenced by propsConversions.h:187 (C:/Users/KASARAPU ROHINI/.gradle/caches/9.4.1/transforms/73ec3f6a28ea02ef884b8a9b5a346e8c/transformed/react-android-0.88.1-debug/prefab/modules/reactnative/include/react/renderer/core/propsConversions.h:187)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(facebook::react::RNCSafeAreaViewEdgesStruct facebook::react::convertRawProp<facebook::react::RNCSafeAreaViewEdgesStruct, facebook::react::RNCSafeAreaViewEdgesStruct>(facebook::react::PropsParserContext const&, facebook::react::RawProps const&, char const*, facebook::react::RNCSafeAreaViewEdgesStruct const&, facebook::react::RNCSafeAreaViewEdgesStruct const&))
+  >>> referenced by propsConversions.h:187 (C:/Users/KASARAPU ROHINI/.gradle/caches/9.4.1/transforms/73ec3f6a28ea02ef884b8a9b5a346e8c/transformed/react-android-0.88.1-debug/prefab/modules/reactnative/include/react/renderer/core/propsConversions.h:187)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(facebook::react::RNCSafeAreaViewCornerAdaptation facebook::react::convertRawProp<facebook::react::RNCSafeAreaViewCornerAdaptation, facebook::react::RNCSafeAreaViewCornerAdaptation>(facebook::react::PropsParserContext const&, facebook::react::RawProps const&, char const*, facebook::react::RNCSafeAreaViewCornerAdaptation const&, facebook::react::RNCSafeAreaViewCornerAdaptation const&))
+  >>> referenced 2 more times
+  
+  ld.lld: error: undefined symbol: __cxa_end_catch
+  >>> referenced by propsConversions.h:192 (C:/Users/KASARAPU ROHINI/.gradle/caches/9.4.1/transforms/73ec3f6a28ea02ef884b8a9b5a346e8c/transformed/react-android-0.88.1-debug/prefab/modules/reactnative/include/react/renderer/core/propsConversions.h:192)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(facebook::react::RNCSafeAreaViewMode facebook::react::convertRawProp<facebook::react::RNCSafeAreaViewMode, facebook::react::RNCSafeAreaViewMode>(facebook::react::PropsParserContext const&, facebook::react::RawProps const&, char const*, facebook::react::RNCSafeAreaViewMode const&, facebook::react::RNCSafeAreaViewMode const&))
+  >>> referenced by propsConversions.h:192 (C:/Users/KASARAPU ROHINI/.gradle/caches/9.4.1/transforms/73ec3f6a28ea02ef884b8a9b5a346e8c/transformed/react-android-0.88.1-debug/prefab/modules/reactnative/include/react/renderer/core/propsConversions.h:192)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(facebook::react::RNCSafeAreaViewMode facebook::react::convertRawProp<facebook::react::RNCSafeAreaViewMode, facebook::react::RNCSafeAreaViewMode>(facebook::react::PropsParserContext const&, facebook::react::RawProps const&, char const*, facebook::react::RNCSafeAreaViewMode const&, facebook::react::RNCSafeAreaViewMode const&))
+  >>> referenced by propsConversions.h:192 (C:/Users/KASARAPU ROHINI/.gradle/caches/9.4.1/transforms/73ec3f6a28ea02ef884b8a9b5a346e8c/transformed/react-android-0.88.1-debug/prefab/modules/reactnative/include/react/renderer/core/propsConversions.h:192)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(facebook::react::RNCSafeAreaViewEdgesStruct facebook::react::convertRawProp<facebook::react::RNCSafeAreaViewEdgesStruct, facebook::react::RNCSafeAreaViewEdgesStruct>(facebook::react::PropsParserContext const&, facebook::react::RawProps const&, char const*, facebook::react::RNCSafeAreaViewEdgesStruct const&, facebook::react::RNCSafeAreaViewEdgesStruct const&))
+  >>> referenced 5 more times
+  
+  ld.lld: error: undefined symbol: std::__ndk1::__next_prime(unsigned long)
+  >>> referenced by __hash_table:1657 (C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__hash_table:1657)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/c56fae5fbbeaf9461750de64cbfba2af/build/generated/source/codegen/jni/safeareacontext-generated.cpp.o:(void std::__ndk1::__hash_table<std::__ndk1::__hash_value_type<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>, facebook::react::TurboModule::MethodMetadata>, std::__ndk1::__unordered_map_hasher<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>, std::__ndk1::__hash_value_type<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>, facebook::react::TurboModule::MethodMetadata>, std::__ndk1::hash<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>>, std::__ndk1::equal_to<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>>, true>, std::__ndk1::__unordered_map_equal<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>, std::__ndk1::__hash_value_type<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>, facebook::react::TurboModule::MethodMetadata>, std::__ndk1::equal_to<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>>, std::__ndk1::hash<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>>, true>, std::__ndk1::allocator<std::__ndk1::__hash_value_type<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>, facebook::react::TurboModule::MethodMetadata>>>::__rehash<true>(unsigned long))
+  >>> referenced by __hash_table:1665 (C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__hash_table:1665)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/c56fae5fbbeaf9461750de64cbfba2af/build/generated/source/codegen/jni/safeareacontext-generated.cpp.o:(void std::__ndk1::__hash_table<std::__ndk1::__hash_value_type<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>, facebook::react::TurboModule::MethodMetadata>, std::__ndk1::__unordered_map_hasher<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>, std::__ndk1::__hash_value_type<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>, facebook::react::TurboModule::MethodMetadata>, std::__ndk1::hash<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>>, std::__ndk1::equal_to<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>>, true>, std::__ndk1::__unordered_map_equal<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>, std::__ndk1::__hash_value_type<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>, facebook::react::TurboModule::MethodMetadata>, std::__ndk1::equal_to<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>>, std::__ndk1::hash<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>>, true>, std::__ndk1::allocator<std::__ndk1::__hash_value_type<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>, facebook::react::TurboModule::MethodMetadata>>>::__rehash<true>(unsigned long))
+  >>> referenced by __hash_table:1657 (C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__hash_table:1657)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(void std::__ndk1::__hash_table<std::__ndk1::__hash_value_type<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>, facebook::react::RawValue>, std::__ndk1::__unordered_map_hasher<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>, std::__ndk1::__hash_value_type<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>, facebook::react::RawValue>, std::__ndk1::hash<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>>, std::__ndk1::equal_to<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>>, true>, std::__ndk1::__unordered_map_equal<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>, std::__ndk1::__hash_value_type<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>, facebook::react::RawValue>, std::__ndk1::equal_to<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>>, std::__ndk1::hash<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>>, true>, std::__ndk1::allocator<std::__ndk1::__hash_value_type<std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>, facebook::react::RawValue>>>::__rehash<true>(unsigned long))
+  >>> referenced 1 more times
+  
+  ld.lld: error: undefined symbol: std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>::basic_string(std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>> const&)
+  >>> referenced by RNCSafeAreaViewShadowNode.cpp:92 (C:/AS/SMF/qr-display-app/node_modules/react-native-safe-area-context/common/cpp/react/renderer/components/safeareacontext/RNCSafeAreaViewShadowNode.cpp:92)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8e3011bb995dc1afd3dfc6a7eb80b4ec/renderer/components/safeareacontext/RNCSafeAreaViewShadowNode.cpp.o:(facebook::react::RNCSafeAreaViewShadowNode::adjustLayoutWithState())
+  >>> referenced by RNCSafeAreaViewShadowNode.cpp:94 (C:/AS/SMF/qr-display-app/node_modules/react-native-safe-area-context/common/cpp/react/renderer/components/safeareacontext/RNCSafeAreaViewShadowNode.cpp:94)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8e3011bb995dc1afd3dfc6a7eb80b4ec/renderer/components/safeareacontext/RNCSafeAreaViewShadowNode.cpp.o:(facebook::react::RNCSafeAreaViewShadowNode::adjustLayoutWithState())
+  >>> referenced by RNCSafeAreaViewShadowNode.cpp:96 (C:/AS/SMF/qr-display-app/node_modules/react-native-safe-area-context/common/cpp/react/renderer/components/safeareacontext/RNCSafeAreaViewShadowNode.cpp:96)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8e3011bb995dc1afd3dfc6a7eb80b4ec/renderer/components/safeareacontext/RNCSafeAreaViewShadowNode.cpp.o:(facebook::react::RNCSafeAreaViewShadowNode::adjustLayoutWithState())
+  >>> referenced 12 more times
+  
+  ld.lld: error: undefined symbol: std::__ndk1::__shared_weak_count::~__shared_weak_count()
+  >>> referenced by shared_ptr.h:263 (C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:263)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/c56fae5fbbeaf9461750de64cbfba2af/build/generated/source/codegen/jni/safeareacontext-generated.cpp.o:(std::__ndk1::__shared_ptr_emplace<facebook::react::NativeSafeAreaContextSpecJSI, std::__ndk1::allocator<facebook::react::NativeSafeAreaContextSpecJSI>>::__shared_ptr_emplace[abi:ne180000]<facebook::react::JavaTurboModule::InitParams const&, std::__ndk1::allocator<facebook::react::NativeSafeAreaContextSpecJSI>, 0>(std::__ndk1::allocator<facebook::react::NativeSafeAreaContextSpecJSI>, facebook::react::JavaTurboModule::InitParams const&))
+  >>> referenced by shared_ptr.h:246 (C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:246)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/c56fae5fbbeaf9461750de64cbfba2af/build/generated/source/codegen/jni/safeareacontext-generated.cpp.o:(std::__ndk1::__shared_ptr_emplace<facebook::react::NativeSafeAreaContextSpecJSI, std::__ndk1::allocator<facebook::react::NativeSafeAreaContextSpecJSI>>::~__shared_ptr_emplace())
+  >>> referenced by shared_ptr.h:263 (C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:263)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/d06e32d2fe667df473094801409d3766/react/renderer/components/safeareacontext/ComponentDescriptors.cpp.o:(std::__ndk1::__shared_ptr_emplace<facebook::react::ConcreteViewShadowNode<&facebook::react::RNCSafeAreaProviderComponentName.<char const at offset 0>, facebook::react::RNCSafeAreaProviderProps, facebook::react::RNCSafeAreaProviderEventEmitter, facebook::react::StateData>, std::__ndk1::allocator<facebook::react::ConcreteViewShadowNode<&facebook::react::RNCSafeAreaProviderComponentName.<char const at offset 0>, facebook::react::RNCSafeAreaProviderProps, facebook::react::RNCSafeAreaProviderEventEmitter, facebook::react::StateData>>>::__shared_ptr_emplace[abi:ne180000]<facebook::react::ShadowNodeFragment const&, std::__ndk1::shared_ptr<facebook::react::ShadowNodeFamily> const&, facebook::react::ShadowNodeTraits, std::__ndk1::allocator<facebook::react::ConcreteViewShadowNode<&facebook::react::RNCSafeAreaProviderComponentName.<char const at offset 0>, facebook::react::RNCSafeAreaProviderProps, facebook::react::RNCSafeAreaProviderEventEmitter, facebook::react::StateData>>, 0>(std::__ndk1::allocator<facebook::react::ConcreteViewShadowNode<&facebook::react::RNCSafeAreaProviderComponentName.<char const at offset 0>, facebook::react::RNCSafeAreaProviderProps, facebook::react::RNCSafeAreaProviderEventEmitter, facebook::react::StateData>>, facebook::react::ShadowNodeFragment const&, std::__ndk1::shared_ptr<facebook::react::ShadowNodeFamily> const&, facebook::react::ShadowNodeTraits&&))
+  >>> referenced 14 more times
+  
+  ld.lld: error: undefined symbol: __cxa_allocate_exception
+  >>> referenced by variant:287 (C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/variant:287)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(std::__ndk1::__throw_bad_variant_access[abi:ne180000]())
+  >>> referenced by Exception.h:50 (C:/Users/KASARAPU ROHINI/.gradle/caches/9.4.1/transforms/73ec3f6a28ea02ef884b8a9b5a346e8c/transformed/react-android-0.88.1-debug/prefab/modules/reactnative/include/folly/lang/Exception.h:50)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(void folly::throw_exception<folly::TypeError>(folly::TypeError&&))
+  >>> referenced by stdexcept:249 (C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/stdexcept:249)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8e3011bb995dc1afd3dfc6a7eb80b4ec/renderer/components/safeareacontext/RNCSafeAreaViewShadowNode.cpp.o:(std::__ndk1::__throw_out_of_range[abi:ne180000](char const*))
+  >>> referenced 2 more times
+  
+  ld.lld: error: undefined symbol: typeinfo for std::bad_variant_access
+  >>> referenced by variant:287 (C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/variant:287)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(std::__ndk1::__throw_bad_variant_access[abi:ne180000]())
+  >>> referenced by variant:287 (C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/variant:287)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(std::__ndk1::__throw_bad_variant_access[abi:ne180000]())
+  
+  ld.lld: error: undefined symbol: __cxa_throw
+  >>> referenced by variant:287 (C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/variant:287)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(std::__ndk1::__throw_bad_variant_access[abi:ne180000]())
+  >>> referenced by Exception.h:50 (C:/Users/KASARAPU ROHINI/.gradle/caches/9.4.1/transforms/73ec3f6a28ea02ef884b8a9b5a346e8c/transformed/react-android-0.88.1-debug/prefab/modules/reactnative/include/folly/lang/Exception.h:50)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(void folly::throw_exception<folly::TypeError>(folly::TypeError&&))
+  >>> referenced by stdexcept:249 (C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/stdexcept:249)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8e3011bb995dc1afd3dfc6a7eb80b4ec/renderer/components/safeareacontext/RNCSafeAreaViewShadowNode.cpp.o:(std::__ndk1::__throw_out_of_range[abi:ne180000](char const*))
+  >>> referenced 2 more times
+  
+  ld.lld: error: undefined symbol: vtable for std::bad_variant_access
+  >>> referenced by variant:263 (C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/variant:263)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(std::bad_variant_access::bad_variant_access())
+  >>> referenced by variant:263 (C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/variant:263)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(std::bad_variant_access::bad_variant_access())
+  >>> the vtable symbol may be undefined because the class is missing its key function (see https://lld.llvm.org/missingkeyfunction)
+  
+  ld.lld: error: undefined symbol: std::exception::~exception()
+  >>> referenced by variant:263 (C:/Users/KASARAPU ROHINI/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/variant:263)
+  >>>               safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d3caa85539bbdc7b4a894f89f38be6a/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o:(std::bad_variant_access::~bad_variant_access())
+  
+  ld.lld: error: too many errors emitted, stopping now (use --error-limit=0 to see all errors)
+  CLANG_~1: error: linker command failed with exit code 1 (use -v to see invocation)
+  [2/40] Building CXX object ReactNativeKCKeepAwakeSpec_autolinked_build/CMakeFiles/react_codegen_ReactNativeKCKeepAwakeSpec.dir/react/renderer/components/ReactNativeKCKeepAwakeSpec/States.cpp.o
+  [3/40] Building CXX object ReactNativeKCKeepAwakeSpec_autolinked_build/CMakeFiles/react_codegen_ReactNativeKCKeepAwakeSpec.dir/react/renderer/components/ReactNativeKCKeepAwakeSpec/EventEmitters.cpp.o
+  [4/40] Building CXX object ReactNativeKCKeepAwakeSpec_autolinked_build/CMakeFiles/react_codegen_ReactNativeKCKeepAwakeSpec.dir/ReactNativeKCKeepAwakeSpec-generated.cpp.o
+  [5/40] Building CXX object rnscreens_autolinked_build/CMakeFiles/react_codegen_rnscreens.dir/f999151a2f9b00b93d79bd7925dfb696/common/cpp/react/renderer/components/rnscreens/RNSStackHeaderItemState.cpp.o
+  [6/40] Building CXX object ReactNativeKCKeepAwakeSpec_autolinked_build/CMakeFiles/react_codegen_ReactNativeKCKeepAwakeSpec.dir/react/renderer/components/ReactNativeKCKeepAwakeSpec/Props.cpp.o
+  [7/40] Building CXX object rnscreens_autolinked_build/CMakeFiles/react_codegen_rnscreens.dir/732db334ac8dbcaaf3a195065fc2a619/cpp/react/renderer/components/rnscreens/RNSScreenStackHeaderSubviewState.cpp.o
+  [8/40] Building CXX object ReactNativeKCKeepAwakeSpec_autolinked_build/CMakeFiles/react_codegen_ReactNativeKCKeepAwakeSpec.dir/react/renderer/components/ReactNativeKCKeepAwakeSpec/ShadowNodes.cpp.o
+  [9/40] Building CXX object ReactNativeKCKeepAwakeSpec_autolinked_build/CMakeFiles/react_codegen_ReactNativeKCKeepAwakeSpec.dir/react/renderer/components/ReactNativeKCKeepAwakeSpec/ComponentDescriptors.cpp.o
+  [10/40] Building CXX object rnscreens_autolinked_build/CMakeFiles/react_codegen_rnscreens.dir/f999151a2f9b00b93d79bd7925dfb696/common/cpp/react/renderer/components/rnscreens/RNSStackHeaderItemShadowNode.cpp.o
+  [11/40] Building CXX object rnscreens_autolinked_build/CMakeFiles/react_codegen_rnscreens.dir/0cb8562a4e9637fd9a91bcb1acace80a/react/renderer/components/rnscreens/RNSScreenStackHeaderSubviewShadowNode.cpp.o
+  [12/40] Building CXX object rnscreens_autolinked_build/CMakeFiles/react_codegen_rnscreens.dir/f999151a2f9b00b93d79bd7925dfb696/common/cpp/react/renderer/components/rnscreens/RNSSplitScreenShadowNode.cpp.o
+  [13/40] Building CXX object rnscreens_autolinked_build/CMakeFiles/react_codegen_rnscreens.dir/732db334ac8dbcaaf3a195065fc2a619/cpp/react/renderer/components/rnscreens/RNSStackHeaderConfigShadowNode.cpp.o
+  [14/40] Building CXX object CMakeFiles/appmodules.dir/C_/AS/SMF/qr-display-app/android/app/build/generated/autolinking/src/main/jni/autolinking.cpp.o
+  ninja: build stopped: subcommand failed.
+  
+  C++ build system [build] failed while executing:
+      @echo off
+      "C:\\Users\\KASARAPU ROHINI\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe" ^
+        -C ^
+        "C:\\AS\\SMF\\qr-display-app\\android\\app\\.cxx\\Debug\\4p1u2c2l\\arm64-v8a" ^
+        appmodules ^
+        react_codegen_rnscreens ^
+        react_codegen_rnsvg ^
+        react_codegen_safeareacontext
+    from C:\AS\SMF\qr-display-app\android\app
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.4.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 2m 13s
+142 actionable tasks: 11 executed, 131 up-to-date
