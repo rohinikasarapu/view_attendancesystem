@@ -2,6 +2,7 @@
 
 const express = require('express');
 const { z } = require('zod');
+const QRCode = require('qrcode');
 
 const asyncHandler = require('../utils/asyncHandler');
 const validate = require('../middleware/validate');
@@ -14,7 +15,7 @@ const router = express.Router();
 
 const currentSchema = z.object({ sessionId: z.string().uuid() });
 
-/** Called by the QR Display app roughly once per window. The backend is the source of truth. */
+/** Called by the browser QR display roughly once per window. The backend is the source of truth. */
 router.get(
   '/current',
   requireAdmin,
@@ -36,10 +37,24 @@ router.get(
         department: session.department,
         classroomId: session.classroomId,
         sessionStatus: session.sessionStatus,
-        sessionType: session.sessionType || 'checkin',
         expiresAt: session.expiresAt,
       },
     });
+  })
+);
+
+router.post(
+  '/image',
+  requireAdmin,
+  validate(z.object({ qrToken: z.string().min(20).max(200) })),
+  asyncHandler(async (req, res) => {
+    await qrService.verifyToken(req.body.qrToken);
+    const svg = await QRCode.toString(req.body.qrToken, {
+      type: 'svg',
+      errorCorrectionLevel: 'M',
+      margin: 2,
+    });
+    res.set('Cache-Control', 'no-store').type('image/svg+xml').send(svg);
   })
 );
 
@@ -61,7 +76,6 @@ router.post(
       classroomId: session.classroomId,
       department: session.department,
       sessionId: session.sessionId,
-      sessionType: session.sessionType || 'checkin',
     });
   })
 );
