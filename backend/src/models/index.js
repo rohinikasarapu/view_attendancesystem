@@ -10,8 +10,9 @@ const Attendance = require('./Attendance');
 const LivenessChallenge = require('./LivenessChallenge');
 const AuditLog = require('./AuditLog');
 const CheckOutClaim = require('./CheckOutClaim');
+const AttendanceSettings = require('./AttendanceSettings');
 
-const all = { Admin, Classroom, AuthorizedFaculty, Faculty, QRSession, QRToken, Attendance, LivenessChallenge, AuditLog, CheckOutClaim };
+const all = { Admin, Classroom, AuthorizedFaculty, Faculty, QRSession, QRToken, Attendance, LivenessChallenge, AuditLog, CheckOutClaim, AttendanceSettings };
 
 /** Build every index up front so a missing unique index fails startup loudly. */
 async function initModels() {

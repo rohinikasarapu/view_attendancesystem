@@ -169,10 +169,15 @@
       return api('/api/admin/classrooms').then(function (roomResult) {
         var room = (roomResult.classrooms || [])[0];
         if (!room) {
-          var error = new Error('No classroom is configured yet. Ask your administrator to set up a classroom once.');
-          error.code = 'NO_CLASSROOM';
-          throw error;
+          return api('/api/admin/classrooms', {
+            method: 'POST',
+            body: { classroomId: 'MAIN', name: 'Main Classroom', department: 'General' },
+          }).then(function (created) {
+            return created.classroom;
+          });
         }
+        return room;
+      }).then(function (room) {
         var start = new Date();
         return api('/api/sessions/create', {
           method: 'POST',
@@ -219,7 +224,7 @@
       try { localStorage.setItem('adminToken', token); } catch (e) { /* storage may be unavailable */ }
       $('whoName').textContent = result.admin.username;
       $('password').value = '';
-      showSetup();
+      startSession();
     }).catch(function (error) { $('loginError').textContent = error.message; });
   });
   $('startSession').addEventListener('click', startSession);
@@ -232,7 +237,7 @@
 
   if (token) {
     $('whoName').textContent = 'Administrator';
-    showSetup();
+    startSession();
   } else {
     show('login');
   }

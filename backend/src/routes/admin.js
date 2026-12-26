@@ -8,6 +8,7 @@ const Admin = require('../models/Admin');
 const Faculty = require('../models/Faculty');
 const AuthorizedFaculty = require('../models/AuthorizedFaculty');
 const Classroom = require('../models/Classroom');
+const env = require('../config/env');
 const Attendance = require('../models/Attendance');
 const AuditLog = require('../models/AuditLog');
 const AppError = require('../utils/AppError');
@@ -17,6 +18,10 @@ const { requireAdmin, requireSuperAdmin, signAdminToken } = require('../middlewa
 const { sensitiveLimiter } = require('../middleware/rateLimiter');
 const { generateRegistrationCode, sha256Hex } = require('../utils/crypto');
 const { audit } = require('../services/auditService');
+const { publicRecord } = require('../services/attendanceService');
+const { localDate, localDateTime } = require('../utils/time');
+const { getSettings, saveSettings, toMinutes } = require('../services/settingsService');
+const { statusFilter } = require('./attendance');
 
 const router = express.Router();
 
@@ -144,6 +149,140 @@ router.delete(
   })
 );
 
+
+// ---------------------------------------------------------------------------------------------
+// Faculty master list (the official records that registration reads name/department from)
+// ---------------------------------------------------------------------------------------------
+const masterRow = z.object({
+  facultyId: z.string().trim().min(2).max(32).transform((x) => x.toUpperCase()),
+  facultyName: z.string().trim().min(2).max(120),
+  department: z.string().trim().min(2).max(100),
+  email: z.string().trim().toLowerCase().email().max(160).nullish().or(z.literal('').transform(() => null)),
+  designation: z.string().trim().max(100).nullish(),
+  active: z.boolean().optional(),
+});
+
+/** Bulk add / update from the college records (the /reports page reads a CSV and posts the rows here). */
+router.post(
+  '/faculty-master/import',
+  validate(z.object({ rows: z.array(z.unknown()).min(1).max(2000) })),
+  asyncHandler(async (req, res) => {
+    const good = [];
+    const rejected = [];
+    const seen = new Set();
+    req.body.rows.forEach((raw, i) => {
+      const r = masterRow.safeParse(raw);
+      if (!r.success) {
+        rejected.push({ row: i + 1, reason: r.error.issues[0].message, path: r.error.issues[0].path.join('.') });
+      } else if (seen.has(r.data.facultyId)) {
+        rejected.push({ row: i + 1, reason: `Duplicate Faculty ID ${r.data.facultyId} in this file.` });
+      } else {
+        seen.add(r.data.facultyId);
+        good.push(r.data);
+      }
+    });
+    let created = 0;
+    let updated = 0;
+    if (good.length) {
+      const ops = good.map((g) => ({
+        updateOne: {
+          filter: { facultyId: g.facultyId },
+          update: {
+            $set: {
+              facultyName: g.facultyName,
+              department: g.department,
+              ...(g.email !== undefined ? { email: g.email || null } : {}),
+              ...(g.designation !== undefined ? { designation: g.designation || null } : {}),
+              ...(g.active !== undefined ? { active: g.active } : {}),
+            },
+            $setOnInsert: { addedBy: req.admin._id, ...(g.active === undefined ? { active: true } : {}) },
+          },
+          upsert: true,
+        },
+      }));
+      const r = await AuthorizedFaculty.bulkWrite(ops, { ordered: false });
+      created = r.upsertedCount;
+      updated = good.length - created;
+      // Keep the biometric registrations' display copy of name/department in step with the master.
+      await Promise.all(
+        good.map((g) => Faculty.updateOne({ facultyId: g.facultyId }, { $set: { facultyName: g.facultyName, department: g.department } }))
+      );
+    }
+    await audit(req, 'faculty_master.import', 'success', { adminId: String(req.admin._id), meta: { created, updated, rejected: rejected.length } });
+    res.json({ success: true, created, updated, rejected });
+  })
+);
+
+router.get(
+  '/faculty-master',
+  validate(
+    z.object({
+      search: z.string().trim().max(60).optional(),
+      active: z.enum(['true', 'false']).optional(),
+      limit: z.coerce.number().int().min(1).max(500).default(100),
+      page: z.coerce.number().int().min(1).default(1),
+    }),
+    'query'
+  ),
+  asyncHandler(async (req, res) => {
+    const { search, active, limit, page } = req.query;
+    const filter = {};
+    if (active) filter.active = active === 'true';
+    if (search) {
+      const rx = new RegExp(search.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i');
+      filter.$or = [{ facultyId: rx }, { facultyName: rx }, { department: rx }];
+    }
+    const [rows, total] = await Promise.all([
+      AuthorizedFaculty.find(filter).sort({ facultyId: 1 }).skip((page - 1) * limit).limit(limit),
+      AuthorizedFaculty.countDocuments(filter),
+    ]);
+    const regs = await Faculty.find({ facultyId: { $in: rows.map((r) => r.facultyId) } }).select('facultyId registrationStatus');
+    const byId = new Map(regs.map((r) => [r.facultyId, r.registrationStatus]));
+    res.json({
+      success: true,
+      total,
+      page,
+      faculty: rows.map((r) => ({
+        facultyId: r.facultyId,
+        facultyName: r.facultyName,
+        department: r.department,
+        email: r.email || null,
+        designation: r.designation || null,
+        active: r.active !== false,
+        registration: byId.get(r.facultyId) || 'not_registered',
+      })),
+    });
+  })
+);
+
+router.patch(
+  '/faculty-master/:facultyId',
+  validate(facultyIdParam, 'params'),
+  validate(
+    z.object({
+      active: z.boolean().optional(),
+      facultyName: z.string().trim().min(2).max(120).optional(),
+      department: z.string().trim().min(2).max(100).optional(),
+      email: z.string().trim().toLowerCase().email().max(160).nullable().optional(),
+      designation: z.string().trim().max(100).nullable().optional(),
+    }).refine((v) => Object.keys(v).length > 0, { message: 'Nothing to change.' })
+  ),
+  asyncHandler(async (req, res) => {
+    const before = await AuthorizedFaculty.findOne({ facultyId: req.params.facultyId });
+    if (!before) throw AppError.notFound('Faculty not found in the master list.', 'FACULTY_ID_NOT_FOUND');
+    const after = await AuthorizedFaculty.findOneAndUpdate({ facultyId: req.params.facultyId }, { $set: req.body }, { new: true });
+    if (req.body.facultyName || req.body.department) {
+      await Faculty.updateOne({ facultyId: after.facultyId }, { $set: { facultyName: after.facultyName, department: after.department } });
+    }
+    await audit(req, 'faculty_master.update', 'success', {
+      facultyId: after.facultyId,
+      adminId: String(req.admin._id),
+      meta: { changes: req.body, wasActive: before.active !== false },
+    });
+    res.json({ success: true, faculty: { facultyId: after.facultyId, facultyName: after.facultyName, department: after.department, active: after.active !== false } });
+  })
+);
+
 const authorizedSchema = z.object({
   facultyId: z.string().trim().min(2).max(32).transform((s) => s.toUpperCase()),
   facultyName: z.string().trim().min(2).max(120),
@@ -205,6 +344,51 @@ router.get(
   })
 );
 
+const hhmm = z.string().regex(/^([01]\d|2[0-3]):[0-5]\d$/, 'Use 24-hour HH:mm, e.g. 09:30');
+const settingsSchema = z
+  .object({
+    enabled: z.boolean(),
+    checkInStart: hhmm.nullable().optional(),
+    checkInEnd: hhmm.nullable().optional(),
+    checkOutStart: hhmm.nullable().optional(),
+    checkOutEnd: hhmm.nullable().optional(),
+  })
+  .superRefine((v, ctx) => {
+    if (!v.enabled) return;
+    for (const [a, b, label] of [['checkInStart', 'checkInEnd', 'Check-in'], ['checkOutStart', 'checkOutEnd', 'Check-out']]) {
+      if (!v[a] || !v[b]) ctx.addIssue({ code: 'custom', path: [a], message: `${label} start and end are required when windows are enabled.` });
+      else if (toMinutes(v[a]) >= toMinutes(v[b])) ctx.addIssue({ code: 'custom', path: [a], message: `${label} start must be earlier than its end (same day).` });
+    }
+  });
+
+/** College timings are entered here by an administrator; none are built in. */
+router.get(
+  '/attendance-settings',
+  asyncHandler(async (req, res) => {
+    const s = await getSettings();
+    res.json({ success: true, timezone: env.TIMEZONE, settings: { enabled: s.enabled, checkInStart: s.checkInStart, checkInEnd: s.checkInEnd, checkOutStart: s.checkOutStart, checkOutEnd: s.checkOutEnd } });
+  })
+);
+
+router.put(
+  '/attendance-settings',
+  validate(settingsSchema),
+  asyncHandler(async (req, res) => {
+    const before = await getSettings();
+    const b = req.body;
+    const saved = await saveSettings(
+      { enabled: b.enabled, checkInStart: b.checkInStart ?? null, checkInEnd: b.checkInEnd ?? null, checkOutStart: b.checkOutStart ?? null, checkOutEnd: b.checkOutEnd ?? null },
+      String(req.admin._id),
+    );
+    await audit(req, 'settings.attendance_windows', 'success', {
+      adminId: String(req.admin._id),
+      meta: { before: { enabled: before.enabled, checkInStart: before.checkInStart, checkInEnd: before.checkInEnd, checkOutStart: before.checkOutStart, checkOutEnd: before.checkOutEnd },
+      after: { enabled: saved.enabled, checkInStart: saved.checkInStart, checkInEnd: saved.checkInEnd, checkOutStart: saved.checkOutStart, checkOutEnd: saved.checkOutEnd } },
+    });
+    res.json({ success: true, settings: { enabled: saved.enabled, checkInStart: saved.checkInStart, checkInEnd: saved.checkInEnd, checkOutStart: saved.checkOutStart, checkOutEnd: saved.checkOutEnd } });
+  })
+);
+
 const classroomSchema = z.object({
   classroomId: z.string().trim().min(1).max(32).transform((s) => s.toUpperCase()),
   name: z.string().trim().min(1).max(100),
@@ -238,46 +422,95 @@ router.get(
   })
 );
 
+const ymd = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
 const attendanceQuery = z.object({
-  date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
+  date: ymd.optional(),
+  from: ymd.optional(), // inclusive date range (ignored when `date` is given)
+  to: ymd.optional(),
   sessionId: z.string().uuid().optional(),
   facultyId: z.string().trim().max(32).optional(),
   department: z.string().trim().max(100).optional(),
+  classroomId: z.string().trim().max(32).optional(),
+  status: z.enum(['checked_in', 'completed']).optional(),
   limit: z.coerce.number().int().min(1).max(500).default(100),
   page: z.coerce.number().int().min(1).default(1),
 });
+
+function attendanceFilter(q) {
+  const filter = {};
+  if (q.date) filter.attendanceDate = q.date;
+  else if (q.from || q.to) {
+    filter.attendanceDate = {};
+    if (q.from) filter.attendanceDate.$gte = q.from;
+    if (q.to) filter.attendanceDate.$lte = q.to;
+  }
+  if (q.sessionId) filter.sessionId = q.sessionId;
+  if (q.facultyId) filter.facultyId = q.facultyId.toUpperCase();
+  if (q.department) filter.department = q.department;
+  if (q.classroomId) filter.classroomId = q.classroomId.toUpperCase();
+  if (q.status) Object.assign(filter, statusFilter(q.status));
+  return filter;
+}
 
 router.get(
   '/attendance',
   validate(attendanceQuery, 'query'),
   asyncHandler(async (req, res) => {
-    const { date, sessionId, facultyId, department, limit, page } = req.query;
-    const filter = {};
-    if (date) filter.attendanceDate = date;
-    if (sessionId) filter.sessionId = sessionId;
-    if (facultyId) filter.facultyId = facultyId.toUpperCase();
-    if (department) filter.department = department;
+    const { limit, page } = req.query;
+    const filter = attendanceFilter(req.query);
     const [rows, total] = await Promise.all([
       Attendance.find(filter).sort({ checkInTime: -1 }).skip((page - 1) * limit).limit(limit),
       Attendance.countDocuments(filter),
     ]);
+    res.set('Cache-Control', 'no-store');
     res.json({
       success: true,
       total,
       page,
-      attendance: rows.map((a) => ({
-        facultyId: a.facultyId,
-        facultyName: a.facultyName,
-        department: a.department,
-        classroomId: a.classroomId,
-        sessionId: a.sessionId,
-        attendanceDate: a.attendanceDate,
-        checkInTime: a.checkInTime,
-        checkOutTime: a.checkOutTime || null,
-        status: a.status,
-        deviceId: a.deviceId,
-      })),
+      timezone: env.TIMEZONE,
+      attendance: rows.map((a) => ({ ...publicRecord(a), deviceId: a.deviceId })),
     });
+  })
+);
+
+const EXPORT_MAX_ROWS = 20000;
+/** Spreadsheet formula injection: a cell that starts with = + - @ would be run by Excel, so prefix it. */
+const csvCell = (v) => {
+  let t = v == null ? '' : String(v);
+  if (/^[=+\-@\t\r]/.test(t)) t = `'${t}`;
+  return /[",\n\r]/.test(t) ? `"${t.replace(/"/g, '""')}"` : t;
+};
+
+/** Same filters as the list, as a CSV file that opens directly in Excel (UTF-8 with BOM). */
+router.get(
+  '/attendance/export',
+  validate(attendanceQuery.omit({ limit: true, page: true }), 'query'),
+  asyncHandler(async (req, res) => {
+    const filter = attendanceFilter(req.query);
+    const rows = await Attendance.find(filter).sort({ attendanceDate: -1, checkInTime: -1 }).limit(EXPORT_MAX_ROWS);
+    const header = [
+      'Faculty ID', 'Faculty Name', 'Department', 'Date', 'Check-In Time', 'Check-Out Time',
+      'Time On Campus (minutes)', 'Attendance Status', 'Check-In Classroom', 'Check-Out Classroom',
+    ];
+    const lines = [header.map(csvCell).join(',')];
+    for (const a of rows) {
+      const r = publicRecord(a);
+      lines.push(
+        [
+          r.facultyId, r.facultyName, r.department, r.attendanceDate,
+          localDateTime(r.checkInTime), localDateTime(r.checkOutTime),
+          r.workMinutes == null ? '' : r.workMinutes, r.attendanceStatusLabel, r.classroomId, r.checkOutClassroomId || '',
+        ].map(csvCell).join(',')
+      );
+    }
+    const stamp = localDate(new Date());
+    res.set({
+      'Content-Type': 'text/csv; charset=utf-8',
+      'Content-Disposition': `attachment; filename="attendance-${stamp}.csv"`,
+      'Cache-Control': 'no-store',
+      'X-Row-Count': String(rows.length),
+    });
+    res.send(`\uFEFF${lines.join('\r\n')}\r\n`);
   })
 );
 
