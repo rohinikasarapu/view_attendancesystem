@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Attendance QR Display</title>
+  <link rel="stylesheet" href="display.css">
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <img src="/reports/vignan-logo.png" alt="Vignan logo">
+      <div>
+        <h1>VIGNAN'S INSTITUTE OF ENGINEERING FOR WOMEN</h1>
+        <small>Faculty Attendance · Classroom QR Display</small>
+      </div>
+    </div>
+    <div id="account" hidden><span id="whoName"></span><button id="signOut" class="link">Sign out</button></div>
+  </header>
+
+  <main>
+    <section id="loginView" class="card narrow" hidden>
+      <h2>Administrator sign in</h2>
+      <form id="loginForm">
+        <label>Username <input id="username" autocomplete="username" required></label>
+        <label>Password <input id="password" type="password" autocomplete="current-password" required></label>
+        <button type="submit" class="primary">Sign in</button>
+      </form>
+      <p id="loginError" class="error" role="alert"></p>
+      <p class="muted">This computer remembers the administrator sign-in until the token expires. Sign out to clear it.</p>
+    </section>
+
+    <section id="setupView" hidden>
+      <div class="card">
+        <h2>Attendance QR</h2>
+        <p class="muted">Start attendance to show the rotating QR code on this computer.</p>
+        <button id="startSession" type="button" class="primary">Start attendance and show QR</button>
+        <p id="setupError" class="error" role="alert"></p>
+      </div>
+    </section>
+
+    <section id="displayView" class="display-layout" hidden>
+      <div class="card qr-card">
+        <div class="status-row"><span id="sessionStatus" class="status">CONNECTING</span><span id="expiryLabel">Waiting for QR…</span></div>
+        <div class="qr-frame">
+          <img id="qrImage" alt="Current attendance QR code" hidden>
+          <p id="qrMessage">Loading current QR code…</p>
+        </div>
+        <div class="countdown-wrap">
+          <div id="countdown" class="countdown">—</div>
+          <div class="track"><div id="progress" class="progress"></div></div>
+          <p id="qrError" class="error" role="alert"></p>
+        </div>
+      </div>
+      <aside class="card session-info">
+        <h2>Attendance session</h2>
+        <p class="muted">Faculty scan this code using the Faculty Attendance app. It refreshes automatically every 5 seconds.</p>
+        <button id="backSetup" class="secondary">Back</button>
+        <button id="endSession" class="danger">End attendance session</button>
+        <p id="endError" class="error" role="alert"></p>
+      </aside>
+    </section>
+  </main>
+
+  <footer>VIGNAN'S INSTITUTE OF ENGINEERING FOR WOMEN</footer>
+  <script src="display.js"></script>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vignan Attendance Reports</title>
+  <link rel="stylesheet" href="reports.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><img src="vignan-logo.png" alt="Vignan logo"><div><h1>VIGNAN'S INSTITUTE OF ENGINEERING FOR WOMEN</h1><small>Faculty Attendance Management System · Reports</small></div></div>
+    <div id="who" hidden><span id="whoName"></span> <a class="header-link" href="/display/">Open QR Display</a> <button id="signOut" class="link">Sign out</button></div>
+  </header>
+
+  <main>
+    <section id="loginView" class="card narrow" hidden>
+      <h2>Administrator sign in</h2>
+      <form id="loginForm">
+        <label>Username <input id="username" autocomplete="username" required></label>
+        <label>Password <input id="password" type="password" autocomplete="current-password" required></label>
+        <button type="submit" class="primary">Sign in</button>
+      </form>
+      <p id="loginError" class="error" role="alert"></p>
+    </section>
+
+    <section id="reportView" hidden>
+      <div class="card">
+        <h2>Faculty list (official records)</h2>
+        <p class="muted">Faculty register with only their Faculty ID. Their name and department come from this list. Upload a CSV with the columns
+          <b>Faculty ID, Name, Department</b>. Existing IDs are updated.</p>
+        <div class="actions">
+          <input id="facultyFile" type="file" accept=".csv,text/csv" style="max-width:320px">
+          <button id="importFaculty" class="secondary" type="button">Upload list</button>
+          <button id="sampleCsv" class="link-dark" type="button">Download sample file</button>
+          <span id="importMsg" class="summary" role="status"></span>
+        </div>
+        <div class="actions" style="margin-top:12px">
+          <input id="facultySearch" placeholder="Search by ID, name or department" style="max-width:320px">
+          <button id="facultyFind" class="secondary" type="button">Search</button>
+        </div>
+        <div class="tablewrap" style="margin-top:12px; box-shadow:none; border:1px solid #e2e8f0">
+          <table style="min-width:640px">
+            <thead><tr><th>Faculty ID</th><th>Name</th><th>Department</th><th>Registration</th><th>Status</th><th></th></tr></thead>
+            <tbody id="facultyRows"><tr><td colspan="6" class="empty">Search to see the list.</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Check-in / check-out times</h2>
+        <p class="muted">Set the college's own timings (24-hour, <span id="tzName">Asia/Kolkata</span>). Nothing is assumed: until you tick the box and save, scans are accepted at any time.</p>
+        <form id="windowForm" class="grid">
+          <label class="check"><input id="winEnabled" type="checkbox"> Only accept attendance inside these times</label>
+          <label>Check-in from <input id="ciStart" type="time"></label>
+          <label>Check-in until <input id="ciEnd" type="time"></label>
+          <label>Check-out from <input id="coStart" type="time"></label>
+          <label>Check-out until <input id="coEnd" type="time"></label>
+        </form>
+        <div class="actions"><button id="saveWindows" class="secondary" type="button">Save times</button><span id="winMsg" class="summary" role="status"></span></div>
+      </div>
+
+      <div class="card">
+        <h2>Find attendance</h2>
+        <form id="filters" class="grid">
+          <label>From date <input id="from" type="date"></label>
+          <label>To date <input id="to" type="date"></label>
+          <label>Faculty ID <input id="facultyId" placeholder="e.g. FAC101" maxlength="32"></label>
+          <label>Department <select id="department"><option value="">All departments</option></select></label>
+          <label>Classroom <input id="classroomId" placeholder="e.g. R101" maxlength="32"></label>
+          <label>Attendance status
+            <select id="status">
+              <option value="">All</option>
+              <option value="checked_in">Checked In (not yet checked out)</option>
+              <option value="completed">Attendance Completed</option>
+            </select>
+          </label>
+        </form>
+        <div class="actions">
+          <button id="search" class="primary">Search</button>
+          <button id="today" class="secondary">Today</button>
+          <button id="clear" class="secondary">Clear filters</button>
+          <span class="spacer"></span>
+          <button id="download" class="secondary">Download Excel (CSV)</button>
+          <button id="print" class="secondary">Print</button>
+        </div>
+        <p id="error" class="error" role="alert"></p>
+      </div>
+
+      <p id="summary" class="summary"></p>
+      <div class="tablewrap">
+        <table id="table">
+          <thead>
+            <tr>
+              <th>Faculty ID</th><th>Faculty Name</th><th>Department</th><th>Date</th>
+              <th>Check-In</th><th>Check-Out</th><th>Time on campus</th><th>Status</th><th>Classroom</th>
+            </tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+      <p><button id="more" class="secondary" hidden>Load more</button></p>
+    </section>
+  </main>
+
+  <script src="reports.js"></script>
+<footer>VIGNAN'S INSTITUTE OF ENGINEERING FOR WOMEN</footer>
+</body>
+</html>

@@ -1,6 +1,7 @@
 'use strict';
 
 const crypto = require('crypto');
+const path = require('path');
 const express = require('express');
 const helmet = require('helmet');
 const cors = require('cors');
@@ -58,6 +59,25 @@ if (env.isProduction) {
     });
   });
 }
+
+// Web report for office staff: sign in as an administrator, filter, download Excel. Static files only; all
+// data comes from the authenticated /api/admin/attendance endpoints. (Served under helmet's strict CSP,
+// so the page uses no inline scripts.)
+app.use(
+  '/reports',
+  express.static(path.join(__dirname, '..', 'public', 'reports'), {
+    index: 'index.html',
+    setHeaders: (res) => res.setHeader('Cache-Control', 'no-store'),
+  })
+);
+
+app.use(
+  '/display',
+  express.static(path.join(__dirname, '..', 'public', 'display'), {
+    index: 'index.html',
+    setHeaders: (res) => res.setHeader('Cache-Control', 'no-store'),
+  })
+);
 
 app.use('/api', globalLimiter);
 
