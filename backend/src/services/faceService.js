@@ -7,7 +7,7 @@ const logger = require('../utils/logger');
 const { encryptJson, decryptJson } = require('../utils/crypto');
 const { cosine } = require('../utils/faceMath');
 
-const POSES = ['front', 'left', 'right', 'up', 'down'];
+const POSES = ['front', 'left', 'right'];
 
 // Pose requirements use the same angle convention as livenessTrace.js
 // (yaw > 0 = person's own left, pitch > 0 = up).
@@ -15,8 +15,6 @@ const POSE_RULES = {
   front: (y, p) => Math.abs(y) < 12 && Math.abs(p) < 12,
   left: (y) => y >= 15,
   right: (y) => y <= -15,
-  up: (y, p) => p >= 10,
-  down: (y, p) => p <= -10,
 };
 
 function encryptTemplate(facultyId, poses) {
@@ -94,15 +92,15 @@ async function findDuplicateFace(facultyId, poses) {
   return null;
 }
 
-/** Validate the five enrolment poses; returns normalised [{pose, embedding}]. */
+/** Validate the three enrolment poses; returns normalised [{pose, embedding}]. */
 function validatePoses(rawPoses, prepareEmbedding) {
   if (!Array.isArray(rawPoses) || rawPoses.length !== POSES.length) {
-    throw AppError.badRequest('POSES_INCOMPLETE', 'All five face angles are required.');
+    throw AppError.badRequest('POSES_INCOMPLETE', 'All three face angles are required.');
   }
   const byPose = new Map();
   for (const p of rawPoses) {
     if (!POSES.includes(p.pose) || byPose.has(p.pose)) {
-      throw AppError.badRequest('POSES_INCOMPLETE', 'Each of the five face angles must be supplied exactly once.');
+      throw AppError.badRequest('POSES_INCOMPLETE', 'Each of the three face angles must be supplied exactly once.');
     }
     if (!POSE_RULES[p.pose](p.yaw, p.pitch)) {
       throw AppError.badRequest('POSE_OUT_OF_RANGE', `The "${p.pose}" capture does not show the required head angle.`);

@@ -38,7 +38,7 @@ const enrollSchema = z.object({
   deviceId: z.string().trim().min(8).max(128),
   poses: z
     .array(z.object({ pose: z.string(), embedding: embeddingArr, yaw: z.number(), pitch: z.number() }))
-    .length(5),
+    .length(3),
   liveness: livenessPayload,
 });
 
@@ -63,7 +63,7 @@ router.post(
       throw AppError.conflict('FACE_ALREADY_ENROLLED', 'This face is already registered under a different faculty ID. Contact the administrator.');
     }
 
-    // Liveness involves head turns, so compare against the best-matching of the five enrolled poses
+    // Liveness involves head turns, so compare against the best-matching of the enrolled poses
     // (attendance-time matching does the same).
     try {
       await livenessService.verifyChallenge({
@@ -87,6 +87,7 @@ router.post(
         $set: {
           faceEmbedding: faceService.encryptTemplate(fid, poses),
           registrationStatus: 'pending_approval',
+          templateModel: 'MobileFaceNet-192d-v1',
           enrolledAt: new Date(),
         },
       }

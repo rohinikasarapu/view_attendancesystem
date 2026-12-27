@@ -15,7 +15,7 @@ async function issueChallenge({ purpose, facultyId, deviceId, ip }) {
     challengeId: crypto.randomUUID(),
     purpose,
     facultyId,
-    sequence: pickSequence(secureRandom, 3),
+    sequence: pickSequence(secureRandom, purpose === 'enroll' ? env.LIVENESS_STEPS_ENROLL : env.LIVENESS_STEPS_ATTENDANCE),
     issuedAt: now,
     expiresAt: new Date(now.getTime() + env.LIVENESS_CHALLENGE_TTL_SECONDS * 1000),
     deviceId,
