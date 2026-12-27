@@ -5,9 +5,10 @@ const env = require('../config/env');
 const QRToken = require('../models/QRToken');
 const QRSession = require('../models/QRSession');
 const AppError = require('../utils/AppError');
+const { verifyTicket } = require('../utils/tickets');
 const { deriveKey, hmac, safeEqual, b64u, sha256Hex } = require('../utils/crypto');
 
-const WINDOW_MS = env.QR_TOKEN_TTL_SECONDS * 1000;
+const WINDOW_MS = env.QR_WINDOW_SECONDS * 1000; // fixed 5 s, see config/env.js
 const key = deriveKey(env.QR_SIGNING_SECRET, 'qr-v1');
 
 /**
@@ -68,7 +69,7 @@ async function getCurrentToken(session, now = Date.now()) {
     sessionId: session.sessionId,
     validFrom: new Date(windowStart),
     expiresAt: new Date(windowStart + WINDOW_MS),
-    ttlSeconds: env.QR_TOKEN_TTL_SECONDS,
+    ttlSeconds: env.QR_WINDOW_SECONDS,
     serverTime: new Date(now),
     msRemaining: windowStart + WINDOW_MS - now,
   };
@@ -78,7 +79,7 @@ async function getCurrentToken(session, now = Date.now()) {
  * Server-side verification. Does NOT consume the token: it stays valid for every faculty
  * member who scans within its window. Duplicate attendance is prevented per faculty+session.
  */
-async function verifyToken(tokenString, { now = Date.now(), classroomId, expectedType } = {}) {
+async function verifyToken(tokenString, { now = Date.now(), classroomId } = {}) {
   const parsed = parseToken(tokenString);
   if (!parsed) throw AppError.badRequest('QR_INVALID', 'This is not a valid attendance QR code.');
 
@@ -92,17 +93,16 @@ async function verifyToken(tokenString, { now = Date.now(), classroomId, expecte
     throw AppError.badRequest('QR_EXPIRED', 'This QR code has expired. Scan the current code on the display.');
   }
 
-  const record = await QRToken.findOne({
-    sessionId: parsed.sessionId,
-    windowStart: parsed.windowStart,
-    tokenHash: sha256Hex(tokenString),
-  });
+  // Independent lookups run together: one round trip instead of two.
+  const [record, session] = await Promise.all([
+    QRToken.findOne({ sessionId: parsed.sessionId, windowStart: parsed.windowStart, tokenHash: sha256Hex(tokenString) }),
+    QRSession.findOne({ sessionId: parsed.sessionId }),
+  ]);
   if (!record) throw AppError.badRequest('QR_INVALID', 'This is not a valid attendance QR code.');
   if (record.status !== 'active') {
     throw new AppError(409, 'SESSION_ENDED', 'This attendance session has ended.');
   }
 
-  const session = await QRSession.findOne({ sessionId: parsed.sessionId });
   if (!session) throw AppError.badRequest('QR_INVALID', 'This is not a valid attendance QR code.');
   if (session.sessionStatus === 'ended') throw new AppError(409, 'SESSION_ENDED', 'This attendance session has ended.');
   if (!isSessionLive(session, now)) {
@@ -111,16 +111,23 @@ async function verifyToken(tokenString, { now = Date.now(), classroomId, expecte
   if (classroomId && session.classroomId !== String(classroomId).toUpperCase()) {
     throw AppError.badRequest('QR_WRONG_CLASSROOM', 'This QR code belongs to a different classroom.');
   }
-  const type = session.sessionType || 'checkin';
-  if (expectedType && type !== expectedType) {
-    throw AppError.badRequest(
-      'QR_WRONG_SESSION_TYPE',
-      type === 'checkout'
-        ? 'This is a CHECK-OUT QR code. Use Check-out in the app.'
-        : 'This is a CHECK-IN QR code. Use Mark Attendance (check-in) in the app.'
-    );
-  }
   return { session, windowStart: parsed.windowStart };
 }
 
-module.exports = { buildToken, parseToken, getCurrentToken, verifyToken, WINDOW_MS };
+/**
+ * After a QR scan was verified, the faculty member picks Check In / Check Out. That can take longer
+ * than the 5 s QR window, so the verified scan is carried as a short-lived signed proof
+ * (see routes/attendance.js validate-qr). Here the proof is checked and the session re-checked live,
+ * so a session that was ended in the meantime is still refused.
+ */
+async function sessionFromProof(proof, expectedFacultyId, { now = Date.now() } = {}) {
+  const p = verifyTicket(proof, 'qrproof', now);
+  if (p.fid !== expectedFacultyId) throw new AppError(401, 'TICKET_INVALID', 'Invalid verification ticket.');
+  const session = await QRSession.findOne({ sessionId: p.sid });
+  if (!session) throw AppError.badRequest('QR_INVALID', 'This is not a valid attendance QR code.');
+  if (session.sessionStatus === 'ended') throw new AppError(409, 'SESSION_ENDED', 'This attendance session has ended.');
+  if (!isSessionLive(session, now)) throw new AppError(409, 'SESSION_NOT_ACTIVE', 'This attendance session is not active.');
+  return { session };
+}
+
+module.exports = { sessionFromProof, buildToken, parseToken, getCurrentToken, verifyToken, WINDOW_MS };
