@@ -3,6 +3,5 @@ export type RootStackParamList = {
   Home: undefined;
   SessionSetup: undefined;
   QRDisplay: { sessionId: string };
-  Approvals: undefined;
   AddFaculty: undefined;
 };

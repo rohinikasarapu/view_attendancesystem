@@ -28,13 +28,6 @@ export type QrCurrent = {
   session: { sessionId: string; department: string; classroomId: string; sessionStatus: string; sessionType: SessionType; expiresAt: string };
 };
 
-export type PendingFaculty = {
-  facultyId: string;
-  facultyName: string;
-  department: string;
-  enrolledAt?: string;
-};
-
 export const api = {
   login: (username: string, password: string) =>
     request<{ token: string; admin: Admin }>('/api/admin/login', { method: 'POST', body: { username, password } }),
@@ -58,19 +51,6 @@ export const api = {
 
   currentQr: (token: string, sessionId: string) =>
     request<QrCurrent>('/api/qr/current', { token, query: { sessionId }, timeoutMs: 4000 }),
-
-  pending: (token: string) =>
-    request<{ faculty: PendingFaculty[] }>('/api/admin/faculty/pending', { token }),
-
-  approve: (token: string, facultyId: string) =>
-    request<unknown>(`/api/admin/faculty/${encodeURIComponent(facultyId)}/approve`, { method: 'PATCH', token }),
-
-  reject: (token: string, facultyId: string, reason: string) =>
-    request<unknown>(`/api/admin/faculty/${encodeURIComponent(facultyId)}/reject`, {
-      method: 'PATCH',
-      token,
-      body: { reason },
-    }),
 
   addAuthorizedFaculty: (token: string, body: { facultyId: string; facultyName: string; department: string }) =>
     request<{ facultyId: string; registrationCode: string }>('/api/admin/authorized-faculty', {

@@ -15,7 +15,6 @@ export default function HomeScreen({ navigation }: NativeStackScreenProps<RootSt
         <Muted>Start an attendance session on this device and show the QR code on the classroom display.</Muted>
       </Card>
       <Button title="Start attendance session" onPress={() => navigation.navigate('SessionSetup')} />
-      <Button title="Faculty approvals" variant="secondary" onPress={() => navigation.navigate('Approvals')} />
       <Button title="Add faculty / registration code" variant="secondary" onPress={() => navigation.navigate('AddFaculty')} />
       <Text style={{ height: 16 }} />
       <Button title="Sign out" variant="secondary" onPress={signOut} />

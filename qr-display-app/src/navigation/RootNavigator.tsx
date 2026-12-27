@@ -3,7 +3,6 @@ import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import { useAuth } from '../auth/AuthContext';
 import { Loading } from '../components/ui';
 import AddFacultyScreen from '../screens/AddFacultyScreen';
-import ApprovalsScreen from '../screens/ApprovalsScreen';
 import HomeScreen from '../screens/HomeScreen';
 import LoginScreen from '../screens/LoginScreen';
 import QRDisplayScreen from '../screens/QRDisplayScreen';
@@ -37,7 +36,6 @@ export default function RootNavigator() {
             component={QRDisplayScreen}
             options={{ headerShown: false, gestureEnabled: false }}
           />
-          <Stack.Screen name="Approvals" component={ApprovalsScreen} options={{ title: 'Faculty approvals' }} />
           <Stack.Screen name="AddFaculty" component={AddFacultyScreen} options={{ title: 'Add faculty' }} />
         </>
       ) : (
