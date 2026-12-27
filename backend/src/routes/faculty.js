@@ -10,7 +10,6 @@ const AppError = require('../utils/AppError');
 const asyncHandler = require('../utils/asyncHandler');
 const validate = require('../middleware/validate');
 const { sensitiveLimiter } = require('../middleware/rateLimiter');
-const { sha256Hex, safeEqual } = require('../utils/crypto');
 const { signTicket } = require('../utils/tickets');
 const { audit } = require('../services/auditService');
 
@@ -24,7 +23,6 @@ const lookupSchema = z.object({ facultyId: idField });
 // (A legacy client that still sends them is tolerated; the values are ignored.)
 const registerSchema = z.object({
   facultyId: idField,
-  registrationCode: z.string().trim().max(32).optional(),
   consent: z.literal(true, { errorMap: () => ({ message: 'Biometric consent is required to register.' }) }),
   deviceId: z.string().trim().min(8).max(128),
 });
@@ -79,7 +77,7 @@ router.post(
   sensitiveLimiter,
   validate(registerSchema),
   asyncHandler(async (req, res) => {
-    const { facultyId, registrationCode, deviceId } = req.body;
+    const { facultyId, deviceId } = req.body;
 
     let authorized;
     try {
@@ -87,18 +85,6 @@ router.post(
     } catch (err) {
       await audit(req, 'faculty.register', 'failure', { facultyId, deviceId, reason: err.code });
       throw err;
-    }
-
-    if (env.REQUIRE_REGISTRATION_CODE) {
-      const ok =
-        registrationCode &&
-        authorized.registrationCodeHash &&
-        !authorized.registrationCodeUsedAt &&
-        safeEqual(sha256Hex(registrationCode.toUpperCase()), authorized.registrationCodeHash);
-      if (!ok) {
-        await audit(req, 'faculty.register', 'failure', { facultyId, deviceId, reason: 'bad_registration_code' });
-        throw new AppError(403, 'NOT_AUTHORIZED_FACULTY', 'The registration code is missing or not valid. Contact the administrator.');
-      }
     }
 
     const consent = { givenAt: new Date(), policyVersion: env.BIOMETRIC_CONSENT_VERSION };
