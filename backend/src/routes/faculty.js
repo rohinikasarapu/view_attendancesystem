@@ -40,7 +40,7 @@ async function checkEligibility(facultyId) {
   }
   const existing = await Faculty.findOne({ facultyId });
   if (existing) {
-    if (['pending_approval', 'approved'].includes(existing.registrationStatus)) {
+    if (existing.registrationStatus === 'approved') {
       throw AppError.conflict('FACULTY_ALREADY_REGISTERED', 'Faculty already registered.');
     }
     if (existing.registrationStatus === 'rejected') {

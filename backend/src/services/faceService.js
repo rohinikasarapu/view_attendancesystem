@@ -80,7 +80,7 @@ async function identify(probe) {
 async function findDuplicateFace(facultyId, poses) {
   const others = await Faculty.find({
     facultyId: { $ne: facultyId },
-    registrationStatus: { $in: ['pending_approval', 'approved'] },
+    registrationStatus: 'approved',
   }).select('+faceEmbedding facultyId');
   for (const o of others) {
     const theirs = decryptTemplate(o);

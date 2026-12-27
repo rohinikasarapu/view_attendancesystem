@@ -86,7 +86,8 @@ router.post(
       {
         $set: {
           faceEmbedding: faceService.encryptTemplate(fid, poses),
-          registrationStatus: 'pending_approval',
+          registrationStatus: 'approved',
+          approvedAt: new Date(),
           templateModel: 'MobileFaceNet-192d-v1',
           enrolledAt: new Date(),
         },
@@ -99,8 +100,8 @@ router.post(
 
     res.status(201).json({
       success: true,
-      message: 'Face registered. Your registration is pending administrator approval.',
-      registrationStatus: 'pending_approval',
+      message: 'Face registered and approved.',
+      registrationStatus: 'approved',
     });
   })
 );
